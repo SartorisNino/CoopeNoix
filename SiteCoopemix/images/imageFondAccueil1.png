@@ -1,0 +1,1949 @@
+<!DOCTYPE html>
+<!--[if IE 7]>
+<html class="ie ie7" lang="fr-FR" xmlns:og="https://ogp.me/ns#" xmlns:fb="https://ogp.me/ns/fb#">
+<![endif]-->
+<!--[if IE 8]>
+<html class="ie ie8" lang="fr-FR" xmlns:og="https://ogp.me/ns#" xmlns:fb="https://ogp.me/ns/fb#">
+<![endif]-->
+<!--[if !(IE 7) | !(IE 8) ]><!-->
+<html lang="fr-FR" xmlns:og="https://ogp.me/ns#" xmlns:fb="https://ogp.me/ns/fb#"><!--<![endif]--><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="profile" href="http://gmpg.org/xfn/11">
+	<link rel="pingback" href="https://www.coopenoix.com/xmlrpc.php">
+	<style>.tgpli-background-inited { background-image: none !important; }img[data-tgpli-image-inited] { display:none !important;visibility:hidden !important; }</style>		<script type="text/javascript" async="" charset="utf-8" src="imageFondAccueil1_files/recaptcha__fr_Hiq2.js" crossorigin="anonymous" integrity="sha384-abIHmAVYnXrFgZ52xJZAB13xWNCLS8w861BpGqE0qMN7C6dx/hd0Wv4eTEvWGv9R"></script><script type="text/javascript">
+			window.tgpLazyItemsOptions = {
+				visibilityOffset: 600,
+				desktopEnable: true,
+				mobileEnable: true			};
+			window.tgpQueue = {
+				nodes: [],
+				add: function(id, data) {
+					data = data || {};
+					if (window.tgpLazyItems !== undefined) {
+						if (this.nodes.length > 0) {
+							window.tgpLazyItems.addNodes(this.flushNodes());
+						}
+						window.tgpLazyItems.addNode({
+							node: document.getElementById(id),
+							data: data
+						});
+					} else {
+						this.nodes.push({
+							node: document.getElementById(id),
+							data: data
+						});
+					}
+				},
+				flushNodes: function() {
+					return this.nodes.splice(0, this.nodes.length);
+				}
+			};
+		</script>
+		<script type="text/javascript" async="" src="imageFondAccueil1_files/thegem-pagespeed-lazy-items_Hiq2.js"></script><meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+	<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>Noix de Grenoble et cerneaux de noix, coopérative de producteurs</title>
+	<meta name="description" content="Coopérative de producteurs Coopenoix - Noix fraiches, noix sèches, cerneaux de noix - AOC AOP Noix de Grenoble - Numéro 1 de la noix française en Europe">
+	<link rel="canonical" href="https://www.coopenoix.com/">
+	<meta property="og:locale" content="fr_FR">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="Noix de Grenoble et cerneaux de noix, coopérative de producteurs">
+	<meta property="og:description" content="Coopérative de producteurs Coopenoix - Noix fraiches, noix sèches, cerneaux de noix - AOC AOP Noix de Grenoble - Numéro 1 de la noix française en Europe">
+	<meta property="og:url" content="https://www.coopenoix.com/">
+	<meta property="og:site_name" content="Coopenoix">
+	<meta property="article:modified_time" content="2026-07-06T09:33:07+00:00">
+	<meta property="og:image" content="https://www.coopenoix.com/wp-content/uploads/2021/08/LOGO-GRIS-COOP-Fond-transparent.png">
+	<meta property="og:image:width" content="1063">
+	<meta property="og:image:height" content="543">
+	<meta property="og:image:type" content="image/png">
+	<meta name="twitter:card" content="summary_large_image">
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebPage","@id":"https:\/\/www.coopenoix.com\/","url":"https:\/\/www.coopenoix.com\/","name":"Noix de Grenoble et cerneaux de noix, coopérative de producteurs","isPartOf":{"@id":"https:\/\/www.coopenoix.com\/#website"},"primaryImageOfPage":{"@id":"https:\/\/www.coopenoix.com\/#primaryimage"},"image":{"@id":"https:\/\/www.coopenoix.com\/#primaryimage"},"thumbnailUrl":"https:\/\/www.coopenoix.com\/wp-content\/uploads\/2021\/08\/LOGO-GRIS-COOP-Fond-transparent-300x153.png","datePublished":"2019-06-16T04:15:37+00:00","dateModified":"2026-07-06T09:33:07+00:00","description":"Coopérative de producteurs Coopenoix - Noix fraiches, noix sèches, cerneaux de noix - AOC AOP Noix de Grenoble - Numéro 1 de la noix française en Europe","breadcrumb":{"@id":"https:\/\/www.coopenoix.com\/#breadcrumb"},"inLanguage":"fr-FR","potentialAction":[{"@type":"ReadAction","target":["https:\/\/www.coopenoix.com\/"]}]},{"@type":"ImageObject","inLanguage":"fr-FR","@id":"https:\/\/www.coopenoix.com\/#primaryimage","url":"https:\/\/www.coopenoix.com\/wp-content\/uploads\/2021\/08\/LOGO-GRIS-COOP-Fond-transparent.png","contentUrl":"https:\/\/www.coopenoix.com\/wp-content\/uploads\/2021\/08\/LOGO-GRIS-COOP-Fond-transparent.png","width":1063,"height":543},{"@type":"BreadcrumbList","@id":"https:\/\/www.coopenoix.com\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil"}]},{"@type":"WebSite","@id":"https:\/\/www.coopenoix.com\/#website","url":"https:\/\/www.coopenoix.com\/","name":"Coopenoix","description":"La coopératve qui fait craquer la noix de Grenoble","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/www.coopenoix.com\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"fr-FR"}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel="dns-prefetch" href="https://fonts.googleapis.com/">
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.coopenoix.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.coopenoix.com%2F">
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.coopenoix.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.coopenoix.com%2F&amp;format=xml">
+		<!-- This site uses the Google Analytics by MonsterInsights plugin v11.3.0 - Using Analytics tracking - https://www.monsterinsights.com/ -->
+							<script src="imageFondAccueil1_files/google-analytics_analytics_Hiq2.js" data-cfasync="false" data-wpfc-render="false" type="text/javascript" async=""></script>
+			<script data-cfasync="false" data-wpfc-render="false" type="text/javascript">
+				var mi_version = '11.3.0';
+				var mi_track_user = true;
+				var mi_no_track_reason = '';
+								var MonsterInsightsDefaultLocations = {"page_location":"https:\/\/www.coopenoix.com\/"};
+								if ( typeof MonsterInsightsPrivacyGuardFilter === 'function' ) {
+					var MonsterInsightsLocations = (typeof MonsterInsightsExcludeQuery === 'object') ? MonsterInsightsPrivacyGuardFilter( MonsterInsightsExcludeQuery ) : MonsterInsightsPrivacyGuardFilter( MonsterInsightsDefaultLocations );
+				} else {
+					var MonsterInsightsLocations = (typeof MonsterInsightsExcludeQuery === 'object') ? MonsterInsightsExcludeQuery : MonsterInsightsDefaultLocations;
+				}
+
+								var disableStrs = [
+										'ga-disable-G-W4C9N8NJKT',
+									];
+
+				/* Function to detect opted out users */
+				function __gtagTrackerIsOptedOut() {
+					for (var index = 0; index < disableStrs.length; index++) {
+						if (document.cookie.indexOf(disableStrs[index] + '=true') > -1) {
+							return true;
+						}
+					}
+
+					return false;
+				}
+
+				/* Disable tracking if the opt-out cookie exists. */
+				if (__gtagTrackerIsOptedOut()) {
+					for (var index = 0; index < disableStrs.length; index++) {
+						window[disableStrs[index]] = true;
+					}
+				}
+
+				/* Opt-out function */
+				function __gtagTrackerOptout() {
+					for (var index = 0; index < disableStrs.length; index++) {
+						document.cookie = disableStrs[index] + '=true; expires=Thu, 31 Dec 2099 23:59:59 UTC; path=/';
+						window[disableStrs[index]] = true;
+					}
+				}
+
+				if ('undefined' === typeof gaOptout) {
+					function gaOptout() {
+						__gtagTrackerOptout();
+					}
+				}
+								window.dataLayer = window.dataLayer || [];
+
+				window.MonsterInsightsDualTracker = {
+					helpers: {},
+					trackers: {},
+				};
+				if (mi_track_user) {
+					function __gtagDataLayer() {
+						dataLayer.push(arguments);
+					}
+
+					function __gtagTracker(type, name, parameters) {
+						if (!parameters) {
+							parameters = {};
+						}
+
+						if (parameters.send_to) {
+							__gtagDataLayer.apply(null, arguments);
+							return;
+						}
+
+						if (type === 'event') {
+														parameters.send_to = monsterinsights_frontend.v4_id;
+							var hookName = name;
+							if (typeof parameters['event_category'] !== 'undefined') {
+								hookName = parameters['event_category'] + ':' + name;
+							}
+
+							if (typeof MonsterInsightsDualTracker.trackers[hookName] !== 'undefined') {
+								MonsterInsightsDualTracker.trackers[hookName](parameters);
+							} else {
+								__gtagDataLayer('event', name, parameters);
+							}
+							
+						} else {
+							__gtagDataLayer.apply(null, arguments);
+						}
+					}
+
+					__gtagTracker('js', new Date());
+					__gtagTracker('set', {
+						'developer_id.dZGIzZG': true,
+											});
+					if ( MonsterInsightsLocations.page_location ) {
+						__gtagTracker('set', MonsterInsightsLocations);
+					}
+										__gtagTracker('config', 'G-W4C9N8NJKT', {"forceSSL":"true","link_attribution":"true"} );
+										window.gtag = __gtagTracker;										(function () {
+						/* https://developers.google.com/analytics/devguides/collection/analyticsjs/ */
+						/* ga and __gaTracker compatibility shim. */
+						var noopfn = function () {
+							return null;
+						};
+						var newtracker = function () {
+							return new Tracker();
+						};
+						var Tracker = function () {
+							return null;
+						};
+						var p = Tracker.prototype;
+						p.get = noopfn;
+						p.set = noopfn;
+						p.send = function () {
+							var args = Array.prototype.slice.call(arguments);
+							args.unshift('send');
+							__gaTracker.apply(null, args);
+						};
+						var __gaTracker = function () {
+							var len = arguments.length;
+							if (len === 0) {
+								return;
+							}
+							var f = arguments[len - 1];
+							if (typeof f !== 'object' || f === null || typeof f.hitCallback !== 'function') {
+								if ('send' === arguments[0]) {
+									var hitConverted, hitObject = false, action;
+									if ('event' === arguments[1]) {
+										if ('undefined' !== typeof arguments[3]) {
+											hitObject = {
+												'eventAction': arguments[3],
+												'eventCategory': arguments[2],
+												'eventLabel': arguments[4],
+												'value': arguments[5] ? arguments[5] : 1,
+											}
+										}
+									}
+									if ('pageview' === arguments[1]) {
+										if ('undefined' !== typeof arguments[2]) {
+											hitObject = {
+												'eventAction': 'page_view',
+												'page_path': arguments[2],
+											}
+										}
+									}
+									if (typeof arguments[2] === 'object') {
+										hitObject = arguments[2];
+									}
+									if (typeof arguments[5] === 'object') {
+										Object.assign(hitObject, arguments[5]);
+									}
+									if ('undefined' !== typeof arguments[1].hitType) {
+										hitObject = arguments[1];
+										if ('pageview' === hitObject.hitType) {
+											hitObject.eventAction = 'page_view';
+										}
+									}
+									if (hitObject) {
+										action = 'timing' === arguments[1].hitType ? 'timing_complete' : hitObject.eventAction;
+										hitConverted = mapArgs(hitObject);
+										__gtagTracker('event', action, hitConverted);
+									}
+								}
+								return;
+							}
+
+							function mapArgs(args) {
+								var arg, hit = {};
+								var gaMap = {
+									'eventCategory': 'event_category',
+									'eventAction': 'event_action',
+									'eventLabel': 'event_label',
+									'eventValue': 'event_value',
+									'nonInteraction': 'non_interaction',
+									'timingCategory': 'event_category',
+									'timingVar': 'name',
+									'timingValue': 'value',
+									'timingLabel': 'event_label',
+									'page': 'page_path',
+									'location': 'page_location',
+									'title': 'page_title',
+									'referrer' : 'page_referrer',
+								};
+								for (arg in args) {
+																		if (!(!args.hasOwnProperty(arg) || !gaMap.hasOwnProperty(arg))) {
+										hit[gaMap[arg]] = args[arg];
+									} else {
+										hit[arg] = args[arg];
+									}
+								}
+								return hit;
+							}
+
+							try {
+								f.hitCallback();
+							} catch (ex) {
+							}
+						};
+						__gaTracker.create = newtracker;
+						__gaTracker.getByName = newtracker;
+						__gaTracker.getAll = function () {
+							return [];
+						};
+						__gaTracker.remove = noopfn;
+						__gaTracker.loaded = true;
+						window['__gaTracker'] = __gaTracker;
+					})();
+									} else {
+										console.log("");
+					(function () {
+						function __gtagTracker() {
+							return null;
+						}
+
+						window['__gtagTracker'] = __gtagTracker;
+						window['gtag'] = __gtagTracker;
+					})();
+									}
+			</script>
+							<!-- / Google Analytics by MonsterInsights -->
+		<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link rel="stylesheet" id="thegem-preloader-css" href="imageFondAccueil1_files/thegem-preloader_Hiq2.css" media="all">
+
+<link rel="stylesheet" id="thegem-reset-css" href="imageFondAccueil1_files/thegem-reset_Hiq2.css" media="all">
+<link rel="stylesheet" id="thegem-grid-css" href="imageFondAccueil1_files/thegem-grid_Hiq2.css" media="all">
+<link rel="stylesheet" id="thegem-header-css" href="imageFondAccueil1_files/thegem-header_Hiq2.css" media="all">
+<link rel="stylesheet" id="thegem-style-css" href="imageFondAccueil1_files/style_Hiq2.css" media="all">
+<link rel="stylesheet" id="thegem-child-style-css" href="imageFondAccueil1_files/style_002_Hiq2.css" media="all">
+<link rel="stylesheet" id="thegem-widgets-css" href="imageFondAccueil1_files/thegem-widgets_Hiq2.css" media="all">
+<link rel="stylesheet" id="thegem-new-css-css" href="imageFondAccueil1_files/thegem-new-css_Hiq2.css" media="all">
+<link rel="stylesheet" id="perevazka-css-css-css" href="imageFondAccueil1_files/thegem-perevazka-css_Hiq2.css" media="all">
+<link rel="stylesheet" id="thegem-google-fonts-css" href="imageFondAccueil1_files/css_Hiq2.css" media="all">
+<link rel="stylesheet" id="thegem-custom-css" href="imageFondAccueil1_files/custom-jBqhlwLN_Hiq2.css" media="all">
+<style id="thegem-custom-inline-css">
+body .breadcrumbs,body .breadcrumbs a,body .bc-devider:before {color: #fff;}body .breadcrumbs .current {	color: #FFD76AFF;	border-bottom: 3px solid #FFD76AFF;}body .breadcrumbs a:hover {	color: #FFD76AFF;}body .page-title-block .breadcrumbs-container{	text-align: center;}.page-breadcrumbs ul li a,.page-breadcrumbs ul li:not(:last-child):after{	color: #99A9B5FF;}.page-breadcrumbs ul li{	color: #3C3950FF;}.page-breadcrumbs ul li a:hover{	color: #3C3950FF;}.block-content {padding-top: 0px;}.gem-slideshow,.slideshow-preloader {}.block-content:last-of-type {padding-bottom: 110px;}#top-area {	display: block;}.header-background:before {	opacity: 0;}body.woocommerce #main.page__top-shadow:before{	display: none;	content: '';	position: absolute;	top: 0;	left: 0;	width: 100%;	height: 5px;	box-shadow: 0px 5px 5px -5px rgba(0, 0, 0, 0.15) inset;	z-index: 1;}body.woocommerce #main.page__top-shadow.visible:before{	display: block;}@media (max-width: 991px) {#page-title {padding-top: 80px;padding-bottom: 80px;}.page-title-inner, body .breadcrumbs{padding-left: 0px;padding-right: 0px;}.page-title-excerpt {margin-top: 18px;}#page-title .page-title-title {margin-top: 0px;}.block-content {}.block-content:last-of-type {}#top-area {	display: block;}}@media (max-width: 767px) {#page-title {padding-top: 80px;padding-bottom: 80px;}.page-title-inner,body .breadcrumbs{padding-left: 0px;padding-right: 0px;}.page-title-excerpt {margin-top: 18px;}#page-title .page-title-title {margin-top: 0px;}.block-content {}.block-content:last-of-type {}#top-area {	display: block;}}
+/*# sourceURL=thegem-custom-inline-css */
+</style>
+<link rel="stylesheet" id="jquery-fancybox-css" href="imageFondAccueil1_files/jquery.fancybox.min_Hiq2.css" media="all">
+<link rel="stylesheet" id="elementor-frontend-legacy-css" href="imageFondAccueil1_files/frontend-legacy.min_Hiq2.css" media="all">
+<link rel="stylesheet" id="elementor-frontend-css" href="imageFondAccueil1_files/frontend.min_Hiq2.css" media="all">
+<link rel="stylesheet" id="widget-divider-css" href="imageFondAccueil1_files/widget-divider.min_Hiq2.css" media="all">
+<link rel="stylesheet" id="thegem-styled-textbox-css" href="imageFondAccueil1_files/thegem-styled-textbox_Hiq2.css" media="all">
+<link rel="stylesheet" id="elementor-post-5596-css" href="imageFondAccueil1_files/post-5596_Hiq2.css" media="all">
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:root :where(.wp-block-icon svg){width: 24px;}
+:where(.wp-block-gallery.is-layout-flex){gap: var( --wp--style--gallery-gap-default, var( --gallery-block--gutter-size, var( --wp--style--block-gap, 0.5em ) ) );}:where(.wp-block-gallery.is-layout-grid){gap: var( --wp--style--gallery-gap-default, var( --gallery-block--gutter-size, var( --wp--style--block-gap, 0.5em ) ) );}
+:where(.wp-block-latest-posts.is-layout-flex){gap: 1.25em;}:where(.wp-block-latest-posts.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-term-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-term-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<link rel="stylesheet" id="contact-form-7-css" href="imageFondAccueil1_files/styles_Hiq2.css" media="all">
+<link rel="stylesheet" id="cookie-notice-front-css" href="imageFondAccueil1_files/front.min_Hiq2.css" media="all">
+<link rel="stylesheet" id="trp-language-switcher-style-css" href="imageFondAccueil1_files/trp-language-switcher_Hiq2.css" media="all">
+<link rel="stylesheet" id="elementor-icons-css" href="imageFondAccueil1_files/elementor-icons.min_Hiq2.css" media="all">
+<link rel="stylesheet" id="elementor-post-5589-css" href="imageFondAccueil1_files/post-5589_Hiq2.css" media="all">
+<link rel="stylesheet" id="widget-heading-css" href="imageFondAccueil1_files/widget-heading.min_Hiq2.css" media="all">
+<link rel="stylesheet" id="widget-image-css" href="imageFondAccueil1_files/widget-image.min_Hiq2.css" media="all">
+<link rel="stylesheet" id="widget-video-css" href="imageFondAccueil1_files/widget-video.min_Hiq2.css" media="all">
+<link rel="stylesheet" id="thegem-icon-css-css" href="imageFondAccueil1_files/thegem-icon_Hiq2.css" media="all">
+<link rel="stylesheet" id="thegem-quickfinder-css" href="imageFondAccueil1_files/thegem-quickfinder_Hiq2.css" media="all">
+<link rel="stylesheet" id="elementor-post-6-css" href="imageFondAccueil1_files/post-6_Hiq2.css" media="all">
+<link rel="stylesheet" id="elementor-gf-local-roboto-css" href="imageFondAccueil1_files/roboto_Hiq2.css" media="all">
+<link rel="stylesheet" id="elementor-gf-local-robotoslab-css" href="imageFondAccueil1_files/robotoslab_Hiq2.css" media="all">
+
+
+
+
+<link rel="stylesheet" id="elementor-icons-shared-0-css" href="imageFondAccueil1_files/fontawesome.min_Hiq2.css" media="all">
+<link rel="stylesheet" id="elementor-icons-fa-solid-css" href="imageFondAccueil1_files/solid.min_Hiq2.css" media="all">
+<link rel="stylesheet" id="elementor-icons-fa-brands-css" href="imageFondAccueil1_files/brands.min_Hiq2.css" media="all">
+<script type="text/javascript">function fullHeightRow() {
+			var fullHeight,
+				offsetTop,
+				element = document.getElementsByClassName('vc_row-o-full-height')[0];
+			if (element) {
+				fullHeight = window.innerHeight;
+				offsetTop = window.pageYOffset + element.getBoundingClientRect().top;
+				if (offsetTop < fullHeight) {
+					fullHeight = 100 - offsetTop / (fullHeight / 100);
+					element.style.minHeight = fullHeight + 'vh'
+				}
+			}
+		}
+		fullHeightRow();</script><script id="jquery-core-js" src="imageFondAccueil1_files/jquery.min_Hiq2.js"></script>
+<script id="jquery-migrate-js" src="imageFondAccueil1_files/jquery-migrate.min_Hiq2.js"></script>
+<script async="" data-wp-strategy="async" id="monsterinsights-frontend-script-js" src="imageFondAccueil1_files/frontend-gtag.min_Hiq2.js"></script>
+<script data-cfasync="false" data-wpfc-render="false" type="text/javascript" id="monsterinsights-frontend-script-js-extra">/* <![CDATA[ */
+var monsterinsights_frontend = {"js_events_tracking":"true","download_extensions":"doc,pdf,ppt,zip,xls,docx,pptx,xlsx","inbound_paths":"[{\"path\":\"\\\/go\\\/\",\"label\":\"affiliate\"},{\"path\":\"\\\/recommend\\\/\",\"label\":\"affiliate\"}]","home_url":"https:\/\/www.coopenoix.com","hash_tracking":"false","v4_id":"G-W4C9N8NJKT"};/* ]]> */
+</script>
+<script id="cookie-notice-front-js-before">
+var cnArgs = {"ajaxUrl":"https:\/\/www.coopenoix.com\/wp-admin\/admin-ajax.php","nonce":"2189c87320","hideEffect":"fade","position":"bottom","onScroll":true,"onScrollOffset":100,"onClick":false,"cookieName":"cookie_notice_accepted","cookieTime":2592000,"cookieTimeRejected":2592000,"globalCookie":false,"redirection":false,"cache":false,"revokeCookies":false,"revokeCookiesOpt":"automatic"};
+
+//# sourceURL=cookie-notice-front-js-before
+</script>
+<script id="cookie-notice-front-js" src="imageFondAccueil1_files/front.min_Hiq2.js"></script>
+<link rel="https://api.w.org/" href="https://www.coopenoix.com/wp-json/"><link rel="alternate" title="JSON" type="application/json" href="https://www.coopenoix.com/wp-json/wp/v2/pages/6"><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.coopenoix.com/xmlrpc.php?rsd">
+
+<link rel="shortlink" href="https://www.coopenoix.com/">
+<link rel="alternate" hreflang="fr-FR" href="https://www.coopenoix.com/">
+<link rel="alternate" hreflang="en-US" href="https://www.coopenoix.com/en/">
+<link rel="alternate" hreflang="fr" href="https://www.coopenoix.com/">
+<link rel="alternate" hreflang="en" href="https://www.coopenoix.com/en/">
+<meta name="generator" content="Elementor 4.2.4; features: additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-auto">
+<style>.recentcomments a{display:inline !important;padding:0 !important;margin:0 !important;}</style>			<style>
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+			</style>
+			<link rel="icon" href="https://www.coopenoix.com/wp-content/uploads/2021/08/Coop_05-removebg-preview.png" sizes="32x32">
+<link rel="icon" href="https://www.coopenoix.com/wp-content/uploads/2021/08/Coop_05-removebg-preview.png" sizes="192x192">
+<link rel="apple-touch-icon" href="https://www.coopenoix.com/wp-content/uploads/2021/08/Coop_05-removebg-preview.png">
+<meta name="msapplication-TileImage" content="https://www.coopenoix.com/wp-content/uploads/2021/08/Coop_05-removebg-preview.png">
+<style id="wp-custom-css">
+.elementor-6 .elementor-element.elementor-element-b5fc0ba {
+    width: 100% !important;
+}
+
+#image-accueil .elementor-column{
+	display: block !important;
+}
+.post-template #page{
+	background: #f0f3f2;
+	
+}
+
+.page-title-excerpt{
+	color: white;
+}
+.post-template #page-title{
+	margin-bottom: 1em;
+	background: none;
+	
+}
+
+.post-template #page-title .elementor-column-wrap{
+	background: url('https://www.coopenoix.com/wp-content/uploads/2021/08/accueil-image6.jpg') center, #0000004a;
+padding: 70px 0;
+background-blend-mode: multiply;
+}
+
+.post-template #page-title h1{
+color:white;
+width: 90%;
+	max-width:980px;
+}
+#actus-accueil .display-posts-listing{
+	padding-left: 0;
+	list-style-type: none;
+}
+#actus-accueil .title{
+	font-size: 36px;
+	text-transform: uppercase;
+	line-height: 53px;
+	font-family: Montserrat;
+}
+
+#actus-accueil .date{
+	display: block;
+	font-size: 24px;
+}
+#actugauche ul{
+	list-style: none;
+}
+
+#actugauche .title{
+	display: none;
+}
+
+.block-content:last-of-type{
+	padding-bottom: 0;
+}
+
+.widget-title .elementor-widget-container{
+	display: inline-block;
+}
+.widget-title h3{
+	display: inline-block !important;
+	line-height: 30px;
+	text-transform: uppercase;
+	font-size: 19px;
+	font-style: normal;
+font-weight: 700;
+	font-family: 'Montserrat';
+	color: #feffff;
+}
+
+.widget-title::after {
+    color: #c8e36c;
+}
+
+.page-title-excerpt{
+	font-weight: bold;
+ 	text-shadow: 0px 1px 6px #000000;
+}
+
+.post-meta-categories a{
+	margin-right: 24px;
+}
+
+
+.post-meta-categories a:first-of-type{
+	margin-right: 18px;
+}
+.elementor-icon-list-item{
+	align-items: baseline !important;
+}
+
+.footer-menu li{
+	margin-left: 0 !important;
+}
+
+.footer-menu li a{
+	display: block;
+	padding: 0.5em 0;
+}
+.footer-menu li::before{
+	background-color: #ffffff00!important;
+	
+}
+
+.site-footer .socials{
+	display: flex;
+justify-content: center;
+}
+
+.socials-item-icon{
+	width: 1.5em;
+	font-size: 32px;
+}
+#image-accueil {
+	background-position:center -1em
+}
+
+.post-footer, .post-meta .post-meta-author, .post-meta-author, .post-meta .sep{
+	display: none;
+}
+
+.form-login{
+	width: auto !important;
+}
+.wpcf7-form input[type="submit"]:not(.gem-button-wpcf-custom) {
+	background-color :#A6C52D;
+}
+
+/* form catalogue pages noix fraiches et cerneaux */
+
+.catalogue-form .wpcf7-checkbox span{
+	vertical-align: super;
+	font-size: 18px;
+}
+.catalogue-form .wpcf7-checkbox input[type="checkbox"]{
+	width: 30px; height: 30px;
+	margin-right:10px;
+}
+
+.catalogue-form .wpcf7-text{
+	color: #2C2E3D !important;
+	border-radius:5px;
+	margin-bottom:10px;
+	padding:6px!important;
+}
+.catalogue-form .wpcf7-submit{
+
+}
+
+.catalogue-form .wpcf7-submit:hover{
+	background-color: #98B316 !important;
+}
+
+
+.catalogue-form .ajax-loader{
+	display: none;
+}
+
+.form-flex{
+	display: flex;
+	gap: 0 12px;
+}
+
+@media only screen and (max-width: 600px) {
+	.form-flex{
+	flex-direction: column;
+}
+}
+
+/*.no_translate{
+	position: absolute;
+}
+
+
+@media only screen and (min-width: 1213px) {
+  .no_translate{
+		bottom: 42% !important;
+		right: 35px;
+		transform: none !important;
+	}
+	
+#primary-menu .menu-item-search{
+	margin-left: 100px;
+}
+}
+@media only screen and (min-width: 980px) {
+  .no_translate{
+		bottom: 35%;
+		transform: translateX(258px);
+	}
+	
+#primary-menu .menu-item-search{
+	margin-left: 100px;
+}
+}
+
+@media only screen and (max-width: 979px) {
+  .no_translate{
+		top: 20px;
+		right: -20px;
+	}
+}*/
+
+.langue-it a::before {
+content: "";
+background-image: url("https://www.coopenoix.com/wp-content/plugins/translatepress-multilingual/assets/images/flags/it_IT.png");
+background-repeat: no-repeat;
+padding: 0 14px;
+	background-position: center;
+}
+
+.langue-de a::before {
+content: "";
+background-image: url("https://www.coopenoix.com/wp-content/plugins/translatepress-multilingual/assets/images/flags/de_DE.png");
+background-repeat: no-repeat;
+padding: 0 14px;
+	background-position: center;
+}
+
+.langue-es a::before {
+content: "";
+background-image: url("https://www.coopenoix.com/wp-content/plugins/translatepress-multilingual/assets/images/flags/es_ES.png");
+background-repeat: no-repeat;
+padding: 0 14px;
+	background-position: center;
+}
+
+.langue-nl a::before {
+content: "";
+background-image: url("https://www.coopenoix.com/wp-content/plugins/translatepress-multilingual/assets/images/flags/nl_NL.png");
+background-repeat: no-repeat;
+padding: 0 14px;
+	background-position: center;
+}
+
+.page-id-8553 #site-header .site-title, .page-id-8015 #site-header .site-title, .page-id-8547 #site-header .site-title,.page-id-8550 #site-header .site-title {
+    display: initial;
+}
+
+.wpcf7-quiz {
+	color: #555 !important;
+}
+
+.item-post{
+	display: flex;
+	gap: 32px;
+	align-items: center;
+}
+
+@media only screen and (max-width: 600px) {
+	.item-post{
+	flex-direction: column;
+}
+	.post-wrapper, .post-image{
+		width: 100% !important;
+	}
+}
+
+.post-wrapper{
+	width: 70%;
+	margin: 0;
+}
+
+.item-post .post-image{
+	width: 30%;
+	margin: 0;
+}
+
+a[href*="lost"]{
+	display: none;
+}
+
+/**a[href*="lost"]:after{
+	visibility: visible;
+	margin-left: -137px;
+	content : "Reinitialiser le mot de passe";
+}**/
+
+.ss-menu-button{
+	display: none;
+}
+
+#menu-verger:hover .ss-menu-button{
+	display: initial;
+}
+
+#menu-recolte:hover .ss-menu-button{
+	display: initial;
+}
+
+#menu-coop:hover .ss-menu-button{
+	display: initial;
+}
+
+::placeholder {
+  opacity: 0.5;
+}
+
+h2 .subtitle {
+  font-size: 0.6em;
+  font-weight: 400;
+  text-transform: none;
+  opacity: 0.7;
+  display: inline-block;
+  margin-left: 6px;
+}
+/* tableau producteur */
+.recolte-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.recolte-table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  font-family: inherit;
+  font-size: 18px;
+  min-width: 700px;
+}
+.recolte-table th,
+.recolte-table td {
+  border: 2px solid #7C9B0F !important;
+  padding: 14px 16px !important;
+  vertical-align: middle !important;
+}
+.recolte-table th {
+  font-weight: 700 !important;
+  text-align: center !important;
+  background: #7C9B0F !important;
+  color: #ffffff !important;
+  font-size: 18px !important;
+  letter-spacing: 0.02em;
+}
+.recolte-table td {
+  background: #f5f5f0 !important;
+  text-align: center !important;
+  font-weight: 700 !important;
+  color: #1a1a1a !important;
+  font-size: 18px !important;
+}
+.recolte-table td.date-cell {
+  background: #b9e6aa !important;
+  color: #1a1a1a !important;
+}
+.recolte-table td.surface-cell {
+  text-align: center !important;
+}
+
+@media (max-width: 768px) {
+  .recolte-table {
+    font-size: 15px;
+    min-width: 500px;
+  }
+  .recolte-table th,
+  .recolte-table td {
+    padding: 10px 10px !important;
+    font-size: 15px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .recolte-table th,
+  .recolte-table td {
+    padding: 8px 6px !important;
+    font-size: 15px !important;
+  }
+}
+</style>
+
+	<script src="imageFondAccueil1_files/wp-emoji-release.min_Hiq2.js" defer="defer"></script></head>
+
+
+<body class="home wp-singular page-template page-template-page-fullwidth page-template-page-fullwidth-php page page-id-6 wp-theme-thegem-elementor wp-child-theme-thegem-elementor-child translatepress-fr_FR fullscreen-search elementor-default elementor-kit-5589 elementor-page elementor-page-6 e--ua-firefox cookies-set cookies-accepted" data-elementor-device-mode="desktop">
+
+	<script type="text/javascript">
+		var gemSettings = {"isTouch":"","forcedLasyDisabled":"","tabletPortrait":"1","tabletLandscape":"","topAreaMobileDisable":"","parallaxDisabled":"","fillTopArea":"","themePath":"https:\/\/www.coopenoix.com\/wp-content\/themes\/thegem-elementor","rootUrl":"https:\/\/www.coopenoix.com","mobileEffectsEnabled":"","isRTL":""};
+		(function() {
+    function isTouchDevice() {
+        return (('ontouchstart' in window) ||
+            (navigator.MaxTouchPoints > 0) ||
+            (navigator.msMaxTouchPoints > 0));
+    }
+
+    window.gemSettings.isTouch = isTouchDevice();
+
+    function userAgentDetection() {
+        var ua = navigator.userAgent.toLowerCase(),
+        platform = navigator.platform.toLowerCase(),
+        UA = ua.match(/(opera|ie|firefox|chrome|version)[\s\/:]([\w\d\.]+)?.*?(safari|version[\s\/:]([\w\d\.]+)|$)/) || [null, 'unknown', 0],
+        mode = UA[1] == 'ie' && document.documentMode;
+
+        window.gemBrowser = {
+            name: (UA[1] == 'version') ? UA[3] : UA[1],
+            version: UA[2],
+            platform: {
+                name: ua.match(/ip(?:ad|od|hone)/) ? 'ios' : (ua.match(/(?:webos|android)/) || platform.match(/mac|win|linux/) || ['other'])[0]
+                }
+        };
+            }
+
+    window.updateGemClientSize = function() {
+        if (window.gemOptions == null || window.gemOptions == undefined) {
+            window.gemOptions = {
+                first: false,
+                clientWidth: 0,
+                clientHeight: 0,
+                innerWidth: -1
+            };
+        }
+
+        window.gemOptions.clientWidth = window.innerWidth || document.documentElement.clientWidth;
+        if (document.body != null && !window.gemOptions.clientWidth) {
+            window.gemOptions.clientWidth = document.body.clientWidth;
+        }
+
+        window.gemOptions.clientHeight = window.innerHeight || document.documentElement.clientHeight;
+        if (document.body != null && !window.gemOptions.clientHeight) {
+            window.gemOptions.clientHeight = document.body.clientHeight;
+        }
+    };
+
+    window.updateGemInnerSize = function(width) {
+        window.gemOptions.innerWidth = width != undefined ? width : (document.body != null ? document.body.clientWidth : 0);
+    };
+
+    userAgentDetection();
+    window.updateGemClientSize(true);
+
+    window.gemSettings.lasyDisabled = window.gemSettings.forcedLasyDisabled || (!window.gemSettings.mobileEffectsEnabled && (window.gemSettings.isTouch || window.gemOptions.clientWidth <= 800));
+})();
+		(function() {
+    if (window.gemBrowser.name == 'safari') {
+        try {
+            var safariVersion = parseInt(window.gemBrowser.version);
+        } catch(e) {
+            var safariVersion = 0;
+        }
+        if (safariVersion >= 9) {
+            window.gemSettings.parallaxDisabled = true;
+            window.gemSettings.fillTopArea = true;
+        }
+    }
+})();
+		(function() {
+    var fullwithData = {
+        page: null,
+        pageWidth: 0,
+        pageOffset: {},
+        fixVcRow: true,
+        pagePaddingLeft: 0
+    };
+
+    function updateFullwidthData() {
+        fullwithData.pageOffset = fullwithData.page.getBoundingClientRect();
+        fullwithData.pageWidth = parseFloat(fullwithData.pageOffset.width);
+        fullwithData.pagePaddingLeft = 0;
+
+        if (fullwithData.page.className.indexOf('vertical-header') != -1) {
+            fullwithData.pagePaddingLeft = 45;
+            if (fullwithData.pageWidth >= 1600) {
+                fullwithData.pagePaddingLeft = 360;
+            }
+            if (fullwithData.pageWidth < 980) {
+                fullwithData.pagePaddingLeft = 0;
+            }
+        }
+    }
+
+    function gem_fix_fullwidth_position(element) {
+        if (element == null) {
+            return false;
+        }
+
+        if (fullwithData.page == null) {
+            fullwithData.page = document.getElementById('page');
+            updateFullwidthData();
+        }
+
+        /*if (fullwithData.pageWidth < 1170) {
+            return false;
+        }*/
+
+        if (!fullwithData.fixVcRow) {
+            return false;
+        }
+
+        if (element.previousElementSibling != null && element.previousElementSibling != undefined && element.previousElementSibling.className.indexOf('fullwidth-block') == -1) {
+            var elementParentViewportOffset = element.previousElementSibling.getBoundingClientRect();
+        } else {
+            var elementParentViewportOffset = element.parentNode.getBoundingClientRect();
+        }
+
+        /*if (elementParentViewportOffset.top > window.gemOptions.clientHeight) {
+            fullwithData.fixVcRow = false;
+            return false;
+        }*/
+
+        if (element.className.indexOf('vc_row') != -1) {
+            var elementMarginLeft = -21;
+            var elementMarginRight = -21;
+        } else {
+            var elementMarginLeft = 0;
+            var elementMarginRight = 0;
+        }
+
+        var offset = parseInt(fullwithData.pageOffset.left + 0.5) - parseInt((elementParentViewportOffset.left < 0 ? 0 : elementParentViewportOffset.left) + 0.5) - elementMarginLeft + fullwithData.pagePaddingLeft;
+        var offsetKey = window.gemSettings.isRTL ? 'right' : 'left';
+
+        element.style.position = 'relative';
+        element.style[offsetKey] = offset + 'px';
+        element.style.width = fullwithData.pageWidth - fullwithData.pagePaddingLeft + 'px';
+
+        if (element.className.indexOf('vc_row') == -1) {
+            element.setAttribute('data-fullwidth-updated', 1);
+        }
+
+        if (element.className.indexOf('vc_row') != -1 && !element.hasAttribute('data-vc-stretch-content')) {
+            var el_full = element.parentNode.querySelector('.vc_row-full-width-before');
+            var padding = -1 * offset;
+            0 > padding && (padding = 0);
+            var paddingRight = fullwithData.pageWidth - padding - el_full.offsetWidth + elementMarginLeft + elementMarginRight;
+            0 > paddingRight && (paddingRight = 0);
+            element.style.paddingLeft = padding + 'px';
+            element.style.paddingRight = paddingRight + 'px';
+        }
+    }
+
+    window.gem_fix_fullwidth_position = gem_fix_fullwidth_position;
+
+    document.addEventListener('DOMContentLoaded', function() {
+        var classes = [];
+
+        if (window.gemSettings.isTouch) {
+            document.body.classList.add('thegem-touch');
+        }
+
+        if (window.gemSettings.lasyDisabled && !window.gemSettings.forcedLasyDisabled) {
+            document.body.classList.add('thegem-effects-disabled');
+        }
+    });
+
+    if (window.gemSettings.parallaxDisabled) {
+        var head  = document.getElementsByTagName('head')[0],
+            link  = document.createElement('style');
+        link.rel  = 'stylesheet';
+        link.type = 'text/css';
+        link.innerHTML = ".fullwidth-block.fullwidth-block-parallax-fixed .fullwidth-block-background { background-attachment: scroll !important; }";
+        head.appendChild(link);
+    }
+})();
+
+(function() {
+    setTimeout(function() {
+        var preloader = document.getElementById('page-preloader');
+        if (preloader != null && preloader != undefined) {
+            preloader.className += ' preloader-loaded';
+        }
+    }, window.pagePreloaderHideTime || 1000);
+})();
+	</script>
+	
+
+
+<div id="page" class="layout-fullwidth header-style-3">
+
+			<a href="#page" class="scroll-top-button"></a>
+	
+	
+		
+		<div id="site-header-wrapper" class="site-header-wrapper-transparent ">
+
+			
+			<div class="menu-overlay"></div>
+			<header id="site-header" class="site-header animated-header mobile-menu-layout-overlay ios-load" role="banner">
+								
+				<div class="header-background">
+					<div class="container container-fullwidth">
+						<div class="header-main logo-position-left header-layout-default header-layout-fullwidth header-style-3">
+																							<div class="site-title">
+											<div class="site-logo" style="width:273px;">
+			<a href="https://www.coopenoix.com/" rel="home" aria-label="Homepage">
+									<span class="logo" style="min-width: 273px;"><img src="imageFondAccueil1_files/logo_a8aaceda074065005db07ce29d981468_1x_Hiq2.png" srcset="imageFondAccueil1_files/logo_a8aaceda074065005db07ce29d981468_1x_Hiq2.png 1x, imageFondAccueil1_files/logo_a8aaceda074065005db07ce29d981468_2x_Hiq2.png 2x, imageFondAccueil1_files/logo_a8aaceda074065005db07ce29d981468_3x_Hiq2.png 3x" alt="Coopenoix" style="width:273px;" class="tgp-exclude default"><img src="imageFondAccueil1_files/logo_c716f1af7912b0a82a7d87f1f6978e75_1x_Hiq2.png" srcset="imageFondAccueil1_files/logo_c716f1af7912b0a82a7d87f1f6978e75_1x_Hiq2.png 1x, imageFondAccueil1_files/logo_c716f1af7912b0a82a7d87f1f6978e75_2x_Hiq2.png 2x, imageFondAccueil1_files/logo_c716f1af7912b0a82a7d87f1f6978e75_3x_Hiq2.png 3x" alt="Coopenoix" style="width: 210px; margin-left: -273px;" class="tgp-exclude small"></span>
+							</a>
+		</div>
+										</div>
+																											<nav id="primary-navigation" class="site-navigation primary-navigation" role="navigation">
+																						<button class="menu-toggle dl-trigger">Primary Menu<span class="menu-line-1"></span><span class="menu-line-2"></span><span class="menu-line-3"></span></button><div class="overlay-menu-wrapper"><div class="overlay-menu-table"><div class="overlay-menu-row"><div class="overlay-menu-cell">																							<ul id="primary-menu" class="nav-menu styled no-responsive"><li id="menu-item-5109" class="i-coop menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-parent menu-item-5109 megamenu-first-element"><a href="https://www.coopenoix.com/la-cooperative/" aria-haspopup="true" aria-expanded="false">La coopérative</a><span class="menu-item-parent-toggle" tabindex="0"></span>
+<ul class="sub-menu styled">
+	<li id="menu-item-6526" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6526 megamenu-first-element"><a href="https://www.coopenoix.com/la-cooperative/coopenoix-ct-noix/">Coopenoix</a></li>
+	<li id="menu-item-5114" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5114 megamenu-first-element"><a href="https://www.coopenoix.com/la-cooperative/qualite-et-certification/">Qualité et certification</a></li>
+	<li id="menu-item-5110" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5110 megamenu-first-element"><a href="https://www.coopenoix.com/la-cooperative/les-producteurs/">Les producteurs</a></li>
+	<li id="menu-item-6281" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6281 megamenu-first-element"><a href="https://www.coopenoix.com/la-cooperative/les-marques-de-coopenoix/">Les marques de Coopenoix</a></li>
+</ul>
+</li>
+<li id="menu-item-5108" class="i-prod menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-parent menu-item-5108 megamenu-first-element"><a href="https://www.coopenoix.com/produits/" aria-haspopup="true" aria-expanded="false">Nos produits</a><span class="menu-item-parent-toggle" tabindex="0"></span>
+<ul class="sub-menu styled">
+	<li id="menu-item-6755" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6755 megamenu-first-element"><a href="https://www.coopenoix.com/produits/noix-de-grenoble-aop/">Noix de Grenoble AOP</a></li>
+	<li id="menu-item-5116" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5116 megamenu-first-element"><a href="https://www.coopenoix.com/produits/noix-de-france/">Noix de France</a></li>
+	<li id="menu-item-5113" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5113 megamenu-first-element"><a href="https://www.coopenoix.com/produits/cerneaux/">Cerneaux de noix</a></li>
+	<li id="menu-item-5115" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5115 megamenu-first-element"><a href="https://www.coopenoix.com/produits/noix-fraiches/">Noix fraîches</a></li>
+	<li id="menu-item-7295" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7295 megamenu-first-element"><a href="https://www.coopenoix.com/produits/noix-bio/">Noix Bio</a></li>
+	<li id="menu-item-6810" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6810 megamenu-first-element"><a href="https://www.coopenoix.com/produits/noix-et-sante/">Noix et santé</a></li>
+</ul>
+</li>
+<li id="menu-item-5107" class="i-actu menu-item menu-item-type-post_type menu-item-object-page menu-item-5107 megamenu-first-element"><a href="https://www.coopenoix.com/actualites/">Actualités</a></li>
+<li id="menu-item-5559" class="nmr-logged-out menu-item menu-item-type-post_type menu-item-object-page menu-item-5559 megamenu-enable megamenu-style-default megamenu-first-element"><a href="https://www.coopenoix.com/identification-producteurs/">Espace producteurs</a></li>
+<li id="menu-item-8576" class="trp-language-switcher-container menu-item menu-item-type-post_type menu-item-object-language_switcher menu-item-has-children current-language-menu-item menu-item-parent menu-item-8576 megamenu-first-element"><a href="https://www.coopenoix.com/" aria-haspopup="true" aria-expanded="false"><span data-no-translation=""><img class="trp-flag-image" data-tgpli-src="https://www.coopenoix.com/wp-content/plugins/translatepress-multilingual/assets/images/flags/fr_FR.png" width="18" height="12" alt="fr_FR" title="Français" data-tgpli-inited="" id="tgpli-6b03f331a9405" src="imageFondAccueil1_files/fr_FR_Hiq2.png"><script>window.tgpQueue.add('tgpli-6b03f331a9405')</script><noscript><img class="trp-flag-image" src="https://www.coopenoix.com/wp-content/plugins/translatepress-multilingual/assets/images/flags/fr_FR.png" width="18" height="12" alt="fr_FR" title="Français"></noscript><span class="trp-ls-language-name">Français</span></span></a><span class="menu-item-parent-toggle" tabindex="0"></span>
+<ul class="sub-menu styled invert">
+	<li id="menu-item-8575" class="trp-language-switcher-container menu-item menu-item-type-post_type menu-item-object-language_switcher menu-item-8575 megamenu-first-element"><a href="https://www.coopenoix.com/en/"><span data-no-translation=""><img class="trp-flag-image" data-tgpli-src="https://www.coopenoix.com/wp-content/plugins/translatepress-multilingual/assets/images/flags/en_US.png" width="18" height="12" alt="en_US" title="English" data-tgpli-inited="" id="tgpli-6b03f331a9429" src="imageFondAccueil1_files/en_US_Hiq2.png"><script>window.tgpQueue.add('tgpli-6b03f331a9429')</script><noscript><img class="trp-flag-image" src="https://www.coopenoix.com/wp-content/plugins/translatepress-multilingual/assets/images/flags/en_US.png" width="18" height="12" alt="en_US" title="English"></noscript><span class="trp-ls-language-name">English</span></span></a></li>
+	<li id="menu-item-8577" class="langue-it menu-item menu-item-type-custom menu-item-object-custom menu-item-8577 megamenu-first-element"><a href="https://www.coopenoix.com/it/">Italiano</a></li>
+	<li id="menu-item-8578" class="langue-de menu-item menu-item-type-custom menu-item-object-custom menu-item-8578 megamenu-first-element"><a href="https://www.coopenoix.com/de/">Deutsch</a></li>
+	<li id="menu-item-8579" class="langue-es menu-item menu-item-type-custom menu-item-object-custom menu-item-8579 megamenu-first-element"><a href="https://www.coopenoix.com/es/">Español</a></li>
+	<li id="menu-item-8580" class="langue-nl menu-item menu-item-type-custom menu-item-object-custom menu-item-8580 megamenu-first-element"><a href="https://www.coopenoix.com/nl/">Nederlands</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-search "><a href="#" aria-label="Rechercher"></a><div class="minisearch "><form role="search" id="searchform" class="sf" action="https://www.coopenoix.com/" method="GET"><input id="searchform-input" class="sf-input" type="text" placeholder="Search..." name="s" aria-label="Rechercher"><span class="sf-submit-icon"></span><input id="searchform-submit" class="sf-submit" type="submit" value="s" aria-label="Rechercher"></form></div></li></ul>																						</div></div></div></div>
+										</nav>
+																														</div>
+					</div>
+				</div>
+			</header><!-- #site-header -->
+					</div><!-- #site-header-wrapper -->
+
+	
+	<div id="main" class="site-main page__top-shadow visible">
+
+<div id="main-content" class="main-content">
+
+<div class="block-content no-top-margin">
+	<div class="panel">
+
+		<div class="panel-center">
+			<article id="post-6" class="post-6 page type-page status-publish">
+
+				<div class="entry-content post-content">
+                    
+					<div class="container">
+						
+							
+											</div><!-- .container -->
+
+					<div class="fullwidth-content">		<div data-elementor-type="wp-page" data-elementor-id="6" class="elementor elementor-6">
+						<section class="elementor-section elementor-top-section elementor-element elementor-element-aad8575 elementor-section-height-min-height elementor-section-boxed elementor-section-height-default elementor-section-items-middle" data-id="aad8575" data-element_type="section" data-e-type="section" id="image-accueil" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-thegem"><div class="elementor-row">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-b5fc0ba elementor-hidden-mobile" data-id="b5fc0ba" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-e98bc34 flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-heading" data-id="e98bc34" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h1 class="elementor-heading-title elementor-size-xxl">Une coopérative</h1>				</div>
+				</div>
+				<div class="elementor-element elementor-element-81d509b flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-heading" data-id="81d509b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="light elementor-heading-title elementor-size-xxl">qui fait craquer la noix de Grenoble</h2>				</div>
+				</div>
+					</div>
+		</div>
+					</div></div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-66db4c45 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="66db4c45" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-thegem"><div class="elementor-row">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-3f67549c" data-id="3f67549c" data-element_type="column" data-e-type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<section class="elementor-section elementor-inner-section elementor-element elementor-element-5b5be694 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="5b5be694" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-thegem"><div class="elementor-row">
+					<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-4f8b0b6e" data-id="4f8b0b6e" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-91a52c8 flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-image" data-id="91a52c8" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img width="300" height="153" data-tgpli-src="https://www.coopenoix.com/wp-content/uploads/2021/08/LOGO-GRIS-COOP-Fond-transparent-300x153.png" class="attachment-medium size-medium wp-image-5763" alt="" data-tgpli-srcset="https://www.coopenoix.com/wp-content/uploads/2021/08/LOGO-GRIS-COOP-Fond-transparent-300x153.png 300w, https://www.coopenoix.com/wp-content/uploads/2021/08/LOGO-GRIS-COOP-Fond-transparent-1024x523.png 1024w, https://www.coopenoix.com/wp-content/uploads/2021/08/LOGO-GRIS-COOP-Fond-transparent-768x392.png 768w, https://www.coopenoix.com/wp-content/uploads/2021/08/LOGO-GRIS-COOP-Fond-transparent.png 1063w" sizes="(max-width: 300px) 100vw, 300px" data-tgpli-inited="" id="tgpli-6b03f331a943c" srcset="imageFondAccueil1_files/LOGO-GRIS-COOP-Fond-transparent-300x153_Hiq2.png 300w, imageFondAccueil1_files/LOGO-GRIS-COOP-Fond-transparent-1024x523_Hiq2.png 1024w, imageFondAccueil1_files/LOGO-GRIS-COOP-Fond-transparent-768x392_Hiq2.png 768w, imageFondAccueil1_files/LOGO-GRIS-COOP-Fond-transparent_Hiq2.png 1063w" src="imageFondAccueil1_files/LOGO-GRIS-COOP-Fond-transparent-300x153_Hiq2.png"><script>window.tgpQueue.add('tgpli-6b03f331a943c')</script><noscript><img width="300" height="153" src="https://www.coopenoix.com/wp-content/uploads/2021/08/LOGO-GRIS-COOP-Fond-transparent-300x153.png" class="attachment-medium size-medium wp-image-5763" alt="" srcset="https://www.coopenoix.com/wp-content/uploads/2021/08/LOGO-GRIS-COOP-Fond-transparent-300x153.png 300w, https://www.coopenoix.com/wp-content/uploads/2021/08/LOGO-GRIS-COOP-Fond-transparent-1024x523.png 1024w, https://www.coopenoix.com/wp-content/uploads/2021/08/LOGO-GRIS-COOP-Fond-transparent-768x392.png 768w, https://www.coopenoix.com/wp-content/uploads/2021/08/LOGO-GRIS-COOP-Fond-transparent.png 1063w" sizes="(max-width: 300px) 100vw, 300px" /></noscript>															</div>
+				</div>
+				<div class="elementor-element elementor-element-1b06a85 elementor-hidden-mobile flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-image" data-id="1b06a85" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img data-tgpli-src="https://www.coopenoix.com/wp-content/uploads/elementor/thumbs/Capture-pfre5vhocdnq5naaapmyeh9bhlb21cwi6uebk9ocu8.png" title="CING" alt="CING" loading="lazy" data-tgpli-inited="" id="tgpli-6b03f331a9446" src="imageFondAccueil1_files/Capture-pfre5vhocdnq5naaapmyeh9bhlb21cwi6uebk9ocu8_Hiq2.png"><script>window.tgpQueue.add('tgpli-6b03f331a9446')</script><noscript><img src="https://www.coopenoix.com/wp-content/uploads/elementor/thumbs/Capture-pfre5vhocdnq5naaapmyeh9bhlb21cwi6uebk9ocu8.png" title="CING" alt="CING" loading="lazy" /></noscript>															</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-75412b1f" data-id="75412b1f" data-element_type="column" data-e-type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-6192497 elementor-hidden-desktop elementor-hidden-tablet flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-image" data-id="6192497" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img data-tgpli-src="https://www.coopenoix.com/wp-content/uploads/elementor/thumbs/Capture-pfre5vhocdnq5naaapmyeh9bhlb21cwi6uebk9ocu8.png" title="CING" alt="CING" loading="lazy" data-tgpli-inited="" id="tgpli-6b03f331a944c" src="imageFondAccueil1_files/Capture-pfre5vhocdnq5naaapmyeh9bhlb21cwi6uebk9ocu8_Hiq2.png"><script>window.tgpQueue.add('tgpli-6b03f331a944c')</script><noscript><img src="https://www.coopenoix.com/wp-content/uploads/elementor/thumbs/Capture-pfre5vhocdnq5naaapmyeh9bhlb21cwi6uebk9ocu8.png" title="CING" alt="CING" loading="lazy" /></noscript>															</div>
+				</div>
+				<div class="elementor-element elementor-element-6b8ec780 flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-text-editor" data-id="6b8ec780" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+												<div class="elementor-text-editor elementor-clearfix">
+						<h2 class="title-h2">Depuis 1929<br><span class="light">spécialiste de la noix française</span></h2>							</div>
+										</div>
+				</div>
+				<div class="elementor-element elementor-element-3762eff7 elementor-widget-divider--view-line flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-divider" data-id="3762eff7" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-38de1313 flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-text-editor" data-id="38de1313" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+												<div class="elementor-text-editor elementor-clearfix">
+						<p>Spécialiste de la noix française depuis 1929, la <strong>coopérative</strong> <strong>Coopenoix</strong> collecte ses noix sèches, noix fraiches et cerneaux de noix, auprès de 400 nuciculteurs qui cultivent, en <strong>Rhône-Alpes</strong>, leurs vergers dans un total respect des règles environnementales et produisent des <strong>noix 100% origine France</strong>.</p>							</div>
+										</div>
+				</div>
+					</div>
+		</div>
+					</div></div>
+		</section>
+				<section class="elementor-section elementor-inner-section elementor-element elementor-element-07732d4 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="07732d4" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-thegem"><div class="elementor-row">
+					<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-381e240" data-id="381e240" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-a883ca0 elementor-widget__width-auto flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-image" data-id="a883ca0" data-element_type="widget" data-e-type="widget" data-no-translation="" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img data-tgpli-src="https://www.coopenoix.com/wp-content/uploads/elementor/thumbs/origine-france-pvbl50qf3y6dmix2yhj0s1izidjzqzu55mzfhug8ao.png" title="origine-france" alt="origine-france" loading="lazy" data-tgpli-inited="" id="tgpli-6b03f331a945f" src="imageFondAccueil1_files/origine-france-pvbl50qf3y6dmix2yhj0s1izidjzqzu55mzfhug8_Hiq2.png"><script>window.tgpQueue.add('tgpli-6b03f331a945f')</script><noscript><img src="https://www.coopenoix.com/wp-content/uploads/elementor/thumbs/origine-france-pvbl50qf3y6dmix2yhj0s1izidjzqzu55mzfhug8ao.png" title="origine-france" alt="origine-france" loading="lazy" /></noscript>															</div>
+				</div>
+				<div class="elementor-element elementor-element-fc98658 elementor-widget__width-auto flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-image" data-id="fc98658" data-element_type="widget" data-e-type="widget" data-no-translation="" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+					<style>.elementor-element-fc98658{display:none !important}</style>				</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-a050521" data-id="a050521" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-fb54990 elementor-widget__width-auto flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-image" data-id="fb54990" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img data-tgpli-src="https://www.coopenoix.com/wp-content/uploads/elementor/thumbs/IFS-BD-pe64wksw306kylt5wrweoee67vmouun84jikwes0lc.png" title="IFS-BD" alt="IFS-BD" loading="lazy" data-tgpli-inited="" id="tgpli-6b03f331a9466" src="imageFondAccueil1_files/IFS-BD-pe64wksw306kylt5wrweoee67vmouun84jikwes0lc_Hiq2.png"><script>window.tgpQueue.add('tgpli-6b03f331a9466')</script><noscript><img src="https://www.coopenoix.com/wp-content/uploads/elementor/thumbs/IFS-BD-pe64wksw306kylt5wrweoee67vmouun84jikwes0lc.png" title="IFS-BD" alt="IFS-BD" loading="lazy" /></noscript>															</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-3e86045" data-id="3e86045" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-e4ed51d elementor-widget__width-auto flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-image" data-id="e4ed51d" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img data-tgpli-src="https://www.coopenoix.com/wp-content/uploads/elementor/thumbs/AB_BD-pe4hl9tskz4aos4orbc66aflifi1iymdii9hiw2ups.png" title="AB_BD" alt="AB_BD" loading="lazy" data-tgpli-inited="" id="tgpli-6b03f331a946c" src="imageFondAccueil1_files/AB_BD-pe4hl9tskz4aos4orbc66aflifi1iymdii9hiw2ups_Hiq2.png"><script>window.tgpQueue.add('tgpli-6b03f331a946c')</script><noscript><img src="https://www.coopenoix.com/wp-content/uploads/elementor/thumbs/AB_BD-pe4hl9tskz4aos4orbc66aflifi1iymdii9hiw2ups.png" title="AB_BD" alt="AB_BD" loading="lazy" /></noscript>															</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-840b8f6" data-id="840b8f6" data-element_type="column" data-e-type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-010eddd flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-text-editor" data-id="010eddd" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+												<div class="elementor-text-editor elementor-clearfix">
+						<p>COOPENOIX est attachée aux valeurs d’une nuciculture 
+respectueuse de la qualité et de l’environnement. Les producteurs 
+adhérents cultivent leurs vergers dans le respect des règles 
+environnementales. L’application de ces bonnes pratiques, tant au sein 
+des exploitations agricoles que de la station, permet de garantir aux 
+consommateurs un produit naturel et sain.</p>							</div>
+										</div>
+				</div>
+					</div>
+		</div>
+					</div></div>
+		</section>
+				<section class="elementor-section elementor-inner-section elementor-element elementor-element-c38de3c elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="c38de3c" data-element_type="section" data-e-type="section" data-no-translation="">
+						<div class="elementor-container elementor-column-gap-thegem"><div class="elementor-row">
+					<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-8c66dd9" data-id="8c66dd9" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap">
+							</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-bb667f0" data-id="bb667f0" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap">
+							</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-00f70ad" data-id="00f70ad" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap">
+							</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-d669c9e" data-id="d669c9e" data-element_type="column" data-e-type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-f9b5acb flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-video" data-id="f9b5acb" data-element_type="widget" data-e-type="widget" data-settings="{&quot;youtube_url&quot;:&quot;https:\/\/youtu.be\/NGKAGVRggpo&quot;,&quot;show_image_overlay&quot;:&quot;yes&quot;,&quot;image_overlay&quot;:{&quot;url&quot;:&quot;https:\/\/www.coopenoix.com\/wp-content\/uploads\/2022\/10\/versioncourte-FR.webp&quot;,&quot;id&quot;:9786,&quot;size&quot;:&quot;&quot;,&quot;alt&quot;:&quot;&quot;,&quot;source&quot;:&quot;library&quot;},&quot;video_type&quot;:&quot;youtube&quot;,&quot;controls&quot;:&quot;yes&quot;}" data-widget_type="video.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-wrapper elementor-open-inline">
+			<div class="elementor-video"></div>				<div class="tgpli-inited elementor-custom-embed-image-overlay" style="background-image: url(https://www.coopenoix.com/wp-content/uploads/2022/10/versioncourte-FR.webp);" id="tgpli-6b03f331a952f"><script>window.tgpQueue.add('tgpli-6b03f331a952f')</script>
+																<div class="elementor-custom-embed-play" role="button" aria-label="Lire la vidéo" tabindex="0">
+							<i aria-hidden="true" class="eicon-play"></i>						</div>
+									</div>
+					</div>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div></div>
+		</section>
+					</div>
+		</div>
+					</div></div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-c1b1939 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="c1b1939" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-thegem"><div class="elementor-row">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-5736deb" data-id="5736deb" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-a55451f flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-thegem-quickfinders" data-id="a55451f" data-element_type="widget" data-e-type="widget" data-settings="{&quot;thegem_elementor_preset&quot;:&quot;grid-basic-centered&quot;}" data-widget_type="thegem-quickfinders.default">
+				<div class="elementor-widget-container">
+					
+<div class="quickfinder row inline-row quickfinder-style-grid-basic-centered">
+			<div class="lazy-loading quickfinder-item inline-column col-md-4 col-sm-6 col-xs-12  lazy-loading-end-animation">
+
+			
+				<div class="quickfinder-item-inner icon-top icon-wrapping-none centered-box button-bottom lazy-loading-item lazy-loading-item-fading" data-ll-effect="fading" data-ll-item-delay="200"> 
+
+											<div class="quickfinder-icon-container">
+
+	<div class="connector-container">
+		<span></span>
+	</div>
+
+	<div class="gem-qf-icon-image-wrapper lazy-loading-item lazy-loading-item-clip" data-ll-effect="clip">
+					<div class="gem-image">
+				<span>
+					<img width="800" height="800" data-tgpli-src="https://www.coopenoix.com/wp-content/uploads/2021/10/NOIX-SECHES-scaled-e1630999880427-BD.jpg" class="attachment-2048x2048 size-2048x2048 wp-image-7638" alt="" data-tgpli-srcset="https://www.coopenoix.com/wp-content/uploads/2021/10/NOIX-SECHES-scaled-e1630999880427-BD.jpg 800w, https://www.coopenoix.com/wp-content/uploads/2021/10/NOIX-SECHES-scaled-e1630999880427-BD-300x300.jpg 300w, https://www.coopenoix.com/wp-content/uploads/2021/10/NOIX-SECHES-scaled-e1630999880427-BD-150x150.jpg 150w, https://www.coopenoix.com/wp-content/uploads/2021/10/NOIX-SECHES-scaled-e1630999880427-BD-768x768.jpg 768w, https://www.coopenoix.com/wp-content/uploads/2021/10/NOIX-SECHES-scaled-e1630999880427-BD-256x256.jpg 256w" sizes="(max-width: 800px) 100vw, 800px" data-tgpli-inited="" id="tgpli-6b03f331a9478" srcset="imageFondAccueil1_files/NOIX-SECHES-scaled-e1630999880427-BD_Hiq2.jpg 800w, imageFondAccueil1_files/NOIX-SECHES-scaled-e1630999880427-BD-300x300_Hiq2.jpg 300w, imageFondAccueil1_files/NOIX-SECHES-scaled-e1630999880427-BD-150x150_Hiq2.jpg 150w, imageFondAccueil1_files/NOIX-SECHES-scaled-e1630999880427-BD-768x768_Hiq2.jpg 768w, imageFondAccueil1_files/NOIX-SECHES-scaled-e1630999880427-BD-256x256_Hiq2.jpg 256w" src="imageFondAccueil1_files/NOIX-SECHES-scaled-e1630999880427-BD_Hiq2.jpg"><script>window.tgpQueue.add('tgpli-6b03f331a9478')</script><noscript><img width="800" height="800" src="https://www.coopenoix.com/wp-content/uploads/2021/10/NOIX-SECHES-scaled-e1630999880427-BD.jpg" class="attachment-2048x2048 size-2048x2048 wp-image-7638" alt="" srcset="https://www.coopenoix.com/wp-content/uploads/2021/10/NOIX-SECHES-scaled-e1630999880427-BD.jpg 800w, https://www.coopenoix.com/wp-content/uploads/2021/10/NOIX-SECHES-scaled-e1630999880427-BD-300x300.jpg 300w, https://www.coopenoix.com/wp-content/uploads/2021/10/NOIX-SECHES-scaled-e1630999880427-BD-150x150.jpg 150w, https://www.coopenoix.com/wp-content/uploads/2021/10/NOIX-SECHES-scaled-e1630999880427-BD-768x768.jpg 768w, https://www.coopenoix.com/wp-content/uploads/2021/10/NOIX-SECHES-scaled-e1630999880427-BD-256x256.jpg 256w" sizes="(max-width: 800px) 100vw, 800px" /></noscript>				</span>
+			</div>
+
+
+		
+			</div>
+
+	<div class="connector-container">
+		<span></span>
+	</div>
+
+</div>
+
+					
+					<div class="quickfinder-item-info-wrapper"> 
+						<div class="quickfinder-item-info lazy-loading-item lazy-loading-item-fading" data-ll-effect="fading" data-ll-item-delay="200">
+	
+		<h4 class="quickfinder-title title-h4 bold">
+			Noix sèches		</h4>
+	
+	
+	</div>					</div>
+
+						<a href="https://www.coopenoix.com/produits/noix-de-france/" class="quickfinder-item-link" aria-label="Read more"></a>
+
+				</div>
+
+					</div>
+			<div class="lazy-loading quickfinder-item inline-column col-md-4 col-sm-6 col-xs-12  lazy-loading-end-animation">
+
+			
+				<div class="quickfinder-item-inner icon-top icon-wrapping-none centered-box button-bottom lazy-loading-item lazy-loading-item-fading" data-ll-effect="fading" data-ll-item-delay="200"> 
+
+											<div class="quickfinder-icon-container">
+
+	<div class="connector-container">
+		<span></span>
+	</div>
+
+	<div class="gem-qf-icon-image-wrapper lazy-loading-item lazy-loading-item-clip" data-ll-effect="clip">
+					<div class="gem-image">
+				<span>
+					<img width="236" height="236" data-tgpli-src="https://www.coopenoix.com/wp-content/uploads/2021/09/CERNEAUX.png" class="attachment-2048x2048 size-2048x2048 wp-image-6296" alt="" data-tgpli-srcset="https://www.coopenoix.com/wp-content/uploads/2021/09/CERNEAUX.png 236w, https://www.coopenoix.com/wp-content/uploads/2021/09/CERNEAUX-150x150.png 150w" sizes="(max-width: 236px) 100vw, 236px" data-tgpli-inited="" id="tgpli-6b03f331a9486" srcset="imageFondAccueil1_files/CERNEAUX_Hiq2.png 236w, imageFondAccueil1_files/CERNEAUX-150x150_Hiq2.png 150w" src="imageFondAccueil1_files/CERNEAUX_Hiq2.png"><script>window.tgpQueue.add('tgpli-6b03f331a9486')</script><noscript><img width="236" height="236" src="https://www.coopenoix.com/wp-content/uploads/2021/09/CERNEAUX.png" class="attachment-2048x2048 size-2048x2048 wp-image-6296" alt="" srcset="https://www.coopenoix.com/wp-content/uploads/2021/09/CERNEAUX.png 236w, https://www.coopenoix.com/wp-content/uploads/2021/09/CERNEAUX-150x150.png 150w" sizes="(max-width: 236px) 100vw, 236px" /></noscript>				</span>
+			</div>
+
+
+		
+			</div>
+
+	<div class="connector-container">
+		<span></span>
+	</div>
+
+</div>
+
+					
+					<div class="quickfinder-item-info-wrapper"> 
+						<div class="quickfinder-item-info lazy-loading-item lazy-loading-item-fading" data-ll-effect="fading" data-ll-item-delay="200">
+	
+		<h4 class="quickfinder-title title-h4 bold">
+			CERNEAUX DE NOIX		</h4>
+	
+	
+	</div>					</div>
+
+						<a href="https://www.coopenoix.com/produits/cerneaux/" class="quickfinder-item-link" aria-label="Read more"></a>
+
+				</div>
+
+					</div>
+			<div class="lazy-loading quickfinder-item inline-column col-md-4 col-sm-6 col-xs-12  lazy-loading-end-animation">
+
+			
+				<div class="quickfinder-item-inner icon-top icon-wrapping-none centered-box button-bottom lazy-loading-item lazy-loading-item-fading" data-ll-effect="fading" data-ll-item-delay="200"> 
+
+											<div class="quickfinder-icon-container">
+
+	<div class="connector-container">
+		<span></span>
+	</div>
+
+	<div class="gem-qf-icon-image-wrapper lazy-loading-item lazy-loading-item-clip" data-ll-effect="clip">
+					<div class="gem-image">
+				<span>
+					<img width="600" height="600" data-tgpli-src="https://www.coopenoix.com/wp-content/uploads/2021/08/lara-fraiche3-e1630999749228.jpg" class="attachment-2048x2048 size-2048x2048 wp-image-6165" alt="" data-tgpli-srcset="https://www.coopenoix.com/wp-content/uploads/2021/08/lara-fraiche3-e1630999749228.jpg 600w, https://www.coopenoix.com/wp-content/uploads/2021/08/lara-fraiche3-e1630999749228-300x300.jpg 300w, https://www.coopenoix.com/wp-content/uploads/2021/08/lara-fraiche3-e1630999749228-150x150.jpg 150w, https://www.coopenoix.com/wp-content/uploads/2021/08/lara-fraiche3-e1630999749228-256x256.jpg 256w" sizes="(max-width: 600px) 100vw, 600px" data-tgpli-inited="" id="tgpli-6b03f331a948d" srcset="imageFondAccueil1_files/lara-fraiche3-e1630999749228_Hiq2.jpg 600w, imageFondAccueil1_files/lara-fraiche3-e1630999749228-300x300_Hiq2.jpg 300w, imageFondAccueil1_files/lara-fraiche3-e1630999749228-150x150_Hiq2.jpg 150w, imageFondAccueil1_files/lara-fraiche3-e1630999749228-256x256_Hiq2.jpg 256w" src="imageFondAccueil1_files/lara-fraiche3-e1630999749228_Hiq2.jpg"><script>window.tgpQueue.add('tgpli-6b03f331a948d')</script><noscript><img width="600" height="600" src="https://www.coopenoix.com/wp-content/uploads/2021/08/lara-fraiche3-e1630999749228.jpg" class="attachment-2048x2048 size-2048x2048 wp-image-6165" alt="" srcset="https://www.coopenoix.com/wp-content/uploads/2021/08/lara-fraiche3-e1630999749228.jpg 600w, https://www.coopenoix.com/wp-content/uploads/2021/08/lara-fraiche3-e1630999749228-300x300.jpg 300w, https://www.coopenoix.com/wp-content/uploads/2021/08/lara-fraiche3-e1630999749228-150x150.jpg 150w, https://www.coopenoix.com/wp-content/uploads/2021/08/lara-fraiche3-e1630999749228-256x256.jpg 256w" sizes="(max-width: 600px) 100vw, 600px" /></noscript>				</span>
+			</div>
+
+
+		
+			</div>
+
+	<div class="connector-container">
+		<span></span>
+	</div>
+
+</div>
+
+					
+					<div class="quickfinder-item-info-wrapper"> 
+						<div class="quickfinder-item-info lazy-loading-item lazy-loading-item-fading" data-ll-effect="fading" data-ll-item-delay="200">
+	
+		<h4 class="quickfinder-title title-h4 bold">
+			NOIX FRAÎCHES		</h4>
+	
+	
+	</div>					</div>
+
+						<a href="https://www.coopenoix.com/produits/noix-fraiches/" class="quickfinder-item-link" aria-label="Read more"></a>
+
+				</div>
+
+					</div>
+	</div>
+				</div>
+				</div>
+					</div>
+		</div>
+					</div></div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-d0e6f82 elementor-section-height-min-height elementor-section-boxed elementor-section-height-default elementor-section-items-middle" data-id="d0e6f82" data-element_type="section" data-e-type="section" id="actus-accueil" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-thegem"><div class="elementor-row">
+					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-9fc7c89" data-id="9fc7c89" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-d053588 elementor-hidden-phone flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-heading" data-id="d053588" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<div class="title-h2 light elementor-heading-title elementor-size-default">l'actu</div>				</div>
+				</div>
+				<div class="elementor-element elementor-element-705b562 elementor-widget__width-inherit elementor-hidden-phone elementor-widget-divider--view-line flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-divider" data-id="705b562" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-d45dc1c elementor-hidden-phone une flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-shortcode" data-id="d45dc1c" data-element_type="widget" data-e-type="widget" id="une" data-widget_type="shortcode.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-shortcode"><ul class="display-posts-listing"><li class="listing-item"><a class="title" href="https://www.coopenoix.com/recrutement-des-saisonniers-recolte-2026/">Recrutement des saisonniers récolte 2026</a> <span class="date">27-08-2026</span></li></ul></div>
+						</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-449ed78" data-id="449ed78" data-element_type="column" data-e-type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-311dacf elementor-hidden-desktop elementor-hidden-tablet flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-heading" data-id="311dacf" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<div class="title-h2 light elementor-heading-title elementor-size-default">l'actu</div>				</div>
+				</div>
+				<div class="elementor-element elementor-element-571f97d elementor-widget__width-inherit elementor-hidden-desktop elementor-hidden-tablet elementor-widget-divider--view-line flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-divider" data-id="571f97d" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-0871bec image elementor-widget__width-inherit flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-shortcode" data-id="0871bec" data-element_type="widget" data-e-type="widget" id="actugauche" data-widget_type="shortcode.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-shortcode"><ul class="display-posts-listing"><li class="listing-item"><a class="image" href="https://www.coopenoix.com/recrutement-des-saisonniers-recolte-2026/"><img width="1024" height="683" data-tgpli-src="https://www.coopenoix.com/wp-content/uploads/2023/01/IMG_6368-1024x683.webp" class="attachment-large size-large wp-post-image" alt="" data-tgpli-srcset="https://www.coopenoix.com/wp-content/uploads/2023/01/IMG_6368-1024x683.webp 1024w, https://www.coopenoix.com/wp-content/uploads/2023/01/IMG_6368-300x200.webp 300w, https://www.coopenoix.com/wp-content/uploads/2023/01/IMG_6368-768x512.webp 768w, https://www.coopenoix.com/wp-content/uploads/2023/01/IMG_6368-18x12.webp 18w, https://www.coopenoix.com/wp-content/uploads/2023/01/IMG_6368.webp 1200w" sizes="(max-width: 1024px) 100vw, 1024px" data-tgpli-inited="" id="tgpli-6b03f331a94a7" srcset="imageFondAccueil1_files/IMG_6368-1024x683_Hiq2.webp 1024w, imageFondAccueil1_files/IMG_6368-300x200_Hiq2.webp 300w, imageFondAccueil1_files/IMG_6368-768x512_Hiq2.webp 768w, imageFondAccueil1_files/IMG_6368-18x12_Hiq2.webp 18w, imageFondAccueil1_files/IMG_6368_Hiq2.webp 1200w" src="imageFondAccueil1_files/IMG_6368-1024x683_Hiq2.webp"><script>window.tgpQueue.add('tgpli-6b03f331a94a7')</script><noscript><img width="1024" height="683" src="https://www.coopenoix.com/wp-content/uploads/2023/01/IMG_6368-1024x683.webp" class="attachment-large size-large wp-post-image" alt="" srcset="https://www.coopenoix.com/wp-content/uploads/2023/01/IMG_6368-1024x683.webp 1024w, https://www.coopenoix.com/wp-content/uploads/2023/01/IMG_6368-300x200.webp 300w, https://www.coopenoix.com/wp-content/uploads/2023/01/IMG_6368-768x512.webp 768w, https://www.coopenoix.com/wp-content/uploads/2023/01/IMG_6368-18x12.webp 18w, https://www.coopenoix.com/wp-content/uploads/2023/01/IMG_6368.webp 1200w" sizes="(max-width: 1024px) 100vw, 1024px" /></noscript></a> <a class="title" href="https://www.coopenoix.com/recrutement-des-saisonniers-recolte-2026/">Recrutement des saisonniers récolte 2026</a></li></ul></div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-a55c51d elementor-hidden-desktop elementor-hidden-tablet flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-shortcode" data-id="a55c51d" data-element_type="widget" data-e-type="widget" data-widget_type="shortcode.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-shortcode"><ul class="display-posts-listing"><li class="listing-item"><a class="title" href="https://www.coopenoix.com/recrutement-des-saisonniers-recolte-2026/">Recrutement des saisonniers récolte 2026</a> <span class="date">27-08-2026</span></li></ul></div>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div></div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-40c6f1c elementor-section-height-min-height elementor-section-items-top elementor-section-boxed elementor-section-height-default" data-id="40c6f1c" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}" data-no-translation="">
+							<div class="elementor-background-overlay"></div>
+							<div class="elementor-container elementor-column-gap-thegem"><div class="elementor-row">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-990e671" data-id="990e671" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-b36d69f flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-text-editor" data-id="b36d69f" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+												<div class="elementor-text-editor elementor-clearfix">
+						<div class="title-h1" style="text-align: center;"><span style="color: #ffffff;">vidéo<br></span></div>							</div>
+										</div>
+				</div>
+				<div class="elementor-element elementor-element-5ae6fa2 flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-text-editor" data-id="5ae6fa2" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+												<div class="elementor-text-editor elementor-clearfix">
+						<div class="title-h1" style="text-align: center;"><span class="light"><span style="color: #ffffff;">4 saisons </span></span><span style="color: #ffffff;">une récolte<br></span></div>							</div>
+										</div>
+				</div>
+				<div class="elementor-element elementor-element-2d8302a elementor-widget__width-inherit elementor-view-default flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-icon" data-id="2d8302a" data-element_type="widget" data-e-type="widget" data-widget_type="icon.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-icon-wrapper">
+			<a class="elementor-icon" href="https://youtu.be/SMagnQDvw3o?si=JroOKsos9OTVnD6p" target="_blank">
+			<i aria-hidden="true" class="fab fa-youtube"></i>			</a>
+		</div>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div></div>
+		</section>
+				</div>
+		</div>
+					<div class="container">
+											</div><!-- .container -->
+
+                    				</div><!-- .entry-content -->
+
+				<div class="container">
+					
+					
+					
+					
+									</div><!-- .container -->
+
+			</article><!-- #post-## -->
+
+		</div>
+
+	</div>
+
+</div><!-- .block-content -->
+
+</div><!-- #main-content -->
+
+
+		</div><!-- #main -->
+		<div id="lazy-loading-point"></div>
+
+												<footer class="custom-footer">
+					<div class="fullwidth-content">
+								<div data-elementor-type="wp-post" data-elementor-id="5596" class="elementor elementor-5596">
+						<section class="elementor-section elementor-top-section elementor-element elementor-element-207fe38 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="207fe38" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+							<div class="elementor-background-overlay"></div>
+							<div class="elementor-container elementor-column-gap-thegem"><div class="elementor-row">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-9307fa1" data-id="9307fa1" data-element_type="column" data-e-type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-0115ca4 flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-text-editor" data-id="0115ca4" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+												<div class="elementor-text-editor elementor-clearfix">
+						<div class="title-h1"><span class="light letter-spacing">Contact</span></div>							</div>
+										</div>
+				</div>
+				<div class="elementor-element elementor-element-ee7fcad elementor-widget-divider--view-line flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-divider" data-id="ee7fcad" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-e24f310 flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-thegem-styled-textbox" data-id="e24f310" data-element_type="widget" data-e-type="widget" data-settings="{&quot;thegem_elementor_preset&quot;:&quot;basic-right-aligned&quot;}" data-widget_type="thegem-styled-textbox.default">
+				<div class="elementor-widget-container">
+					
+<div class="gem-textbox styled-textbox-basic-right-aligned">
+
+	
+		<div class="gem-textbox-top gem-textbox-top-none default-fill">
+					</div>
+	
+	<div class="gem-textbox-inner">
+
+		<div class="gem-textbox-content default-background icon-top gem-textbox-icon-horizontal-left gem-textbox-icon-image-wrapping-inline">
+
+							<div class="gem-texbox-icon-image-wrapper">
+
+											<div class="icon-top left">
+							<div class="gem-textbox-icon">
+								<div class="elementor-icon">
+									<i aria-hidden="true" class="gem-elegant icon-pin-alt"></i>								</div>
+							</div>
+						</div>
+					
+					
+				</div>
+			
+			<div class="gem-texbox-text-wrapper">
+
+									
+					
+						<div class="gem-textbox-description gem-text-output">
+							<div class="styled-subtitle title-h6"><span style="color: #333333">75, avenue de la Noix de Grenoble</span><span style="color: #333333"><br>38470 Vinay - France</span><br><span style="color: #333333">45.21331, 5.41752</span></div>						</div>
+
+					
+				
+				
+			</div>
+
+		</div>
+
+	</div>
+
+	
+		<div class="gem-textbox-bottom gem-textbox-bottom-none default-fill">
+				</div>
+	
+	
+</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-2b57a15 flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-thegem-styled-textbox" data-id="2b57a15" data-element_type="widget" data-e-type="widget" data-settings="{&quot;thegem_elementor_preset&quot;:&quot;basic-right-aligned&quot;}" data-widget_type="thegem-styled-textbox.default">
+				<div class="elementor-widget-container">
+					
+<div class="gem-textbox styled-textbox-basic-right-aligned">
+
+	
+		<div class="gem-textbox-top gem-textbox-top-none default-fill">
+					</div>
+	
+	<div class="gem-textbox-inner">
+
+		<div class="gem-textbox-content default-background icon-top gem-textbox-icon-horizontal-left gem-textbox-icon-image-wrapping-inline">
+
+							<div class="gem-texbox-icon-image-wrapper">
+
+											<div class="icon-top left">
+							<div class="gem-textbox-icon">
+								<div class="elementor-icon">
+									<i aria-hidden="true" class="gem-mdi mdi-phone"></i>								</div>
+							</div>
+						</div>
+					
+					
+				</div>
+			
+			<div class="gem-texbox-text-wrapper">
+
+									
+					
+						<div class="gem-textbox-description gem-text-output">
+							<div class="styled-subtitle title-h5 title-h6"><span style="color: #3c3950">+</span><span style="color: #3c3950">33&nbsp;(0)4&nbsp;76&nbsp;36&nbsp;80&nbsp;33</span></div>						</div>
+
+					
+				
+				
+			</div>
+
+		</div>
+
+	</div>
+
+	
+		<div class="gem-textbox-bottom gem-textbox-bottom-none default-fill">
+				</div>
+	
+	
+</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-fe6ad15 flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-thegem-styled-textbox" data-id="fe6ad15" data-element_type="widget" data-e-type="widget" data-settings="{&quot;thegem_elementor_preset&quot;:&quot;basic-right-aligned&quot;}" data-widget_type="thegem-styled-textbox.default">
+				<div class="elementor-widget-container">
+					
+<div class="gem-textbox styled-textbox-basic-right-aligned">
+
+	
+		<div class="gem-textbox-top gem-textbox-top-none default-fill">
+					</div>
+	
+	<div class="gem-textbox-inner">
+
+		<div class="gem-textbox-content default-background icon-top gem-textbox-icon-horizontal-left gem-textbox-icon-image-wrapping-inline">
+
+							<div class="gem-texbox-icon-image-wrapper">
+
+											<div class="icon-top left">
+							<div class="gem-textbox-icon">
+								<div class="elementor-icon">
+									<i aria-hidden="true" class="fas fa-fax"></i>								</div>
+							</div>
+						</div>
+					
+					
+				</div>
+			
+			<div class="gem-texbox-text-wrapper">
+
+									
+					
+						<div class="gem-textbox-description gem-text-output">
+							<div class="styled-subtitle title-h5 title-h6"><span style="color: #3c3950">+33 (0)4 76 36 63 69</span></div>						</div>
+
+					
+				
+				
+			</div>
+
+		</div>
+
+	</div>
+
+	
+		<div class="gem-textbox-bottom gem-textbox-bottom-none default-fill">
+				</div>
+	
+	
+</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-de4bbae flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-thegem-styled-textbox" data-id="de4bbae" data-element_type="widget" data-e-type="widget" data-settings="{&quot;thegem_elementor_preset&quot;:&quot;basic-right-aligned&quot;}" data-widget_type="thegem-styled-textbox.default">
+				<div class="elementor-widget-container">
+					
+<div class="gem-textbox styled-textbox-basic-right-aligned">
+
+	
+		<div class="gem-textbox-top gem-textbox-top-none default-fill">
+					</div>
+	
+	<div class="gem-textbox-inner">
+
+		<div class="gem-textbox-content default-background icon-top gem-textbox-icon-horizontal-left gem-textbox-icon-image-wrapping-inline">
+
+							<div class="gem-texbox-icon-image-wrapper">
+
+											<div class="icon-top left">
+							<div class="gem-textbox-icon">
+								<div class="elementor-icon">
+									<i aria-hidden="true" class="gem-elegant icon-mail-alt"></i>								</div>
+							</div>
+						</div>
+					
+					
+				</div>
+			
+			<div class="gem-texbox-text-wrapper">
+
+									
+					
+						<div class="gem-textbox-description gem-text-output">
+							<p><span style="color: #3c3950;font-weight:600;font-size:2rem"><a href="mailto:contact@coopenoix.com">contact@coopenoix.com</a></span></p>						</div>
+
+					
+				
+				
+			</div>
+
+		</div>
+
+	</div>
+
+	
+		<div class="gem-textbox-bottom gem-textbox-bottom-none default-fill">
+				</div>
+	
+	
+</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-81170ef elementor-widget__width-auto elementor-view-default flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-icon" data-id="81170ef" data-element_type="widget" data-e-type="widget" data-widget_type="icon.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-icon-wrapper">
+			<a class="elementor-icon" href="https://www.facebook.com/people/Coopenoix-Officiel-France-Depuis-1929/61560061714810/?locale=fr_FR" target="_blank">
+			<i aria-hidden="true" class="fab fa-facebook-f"></i>			</a>
+		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-70d8abd elementor-widget__width-auto elementor-view-default flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-icon" data-id="70d8abd" data-element_type="widget" data-e-type="widget" data-widget_type="icon.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-icon-wrapper">
+			<a class="elementor-icon" href="https://www.linkedin.com/company/coopenoix/" target="_blank">
+			<i aria-hidden="true" class="gem-elegant social-linkedin"></i>			</a>
+		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-6a3bbff elementor-widget__width-auto elementor-view-default flex-horizontal-align-default flex-horizontal-align-tablet-default flex-horizontal-align-mobile-default flex-vertical-align-default flex-vertical-align-tablet-default flex-vertical-align-mobile-default elementor-widget elementor-widget-icon" data-id="6a3bbff" data-element_type="widget" data-e-type="widget" data-widget_type="icon.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-icon-wrapper">
+			<a class="elementor-icon" href="https://www.youtube.com/channel/UCynag11BVDKcQG1awogZEhw" target="_blank">
+			<i aria-hidden="true" class="fab fa-youtube"></i>			</a>
+		</div>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div></div>
+		</section>
+				</div>
+							</div>
+									</footer>
+									<footer id="colophon" class="site-footer" role="contentinfo">
+				<div class="container">
+					
+<div class="row inline-row footer-widget-area" role="complementary" style="position: relative; height: 782.667px;">
+	<div id="text-4" class="widget inline-column col-md-4 col-sm-6 col-xs-12 count-3 widget_text" style="position: absolute; left: 0px; top: 0px;"><h3 class="widget-title">COOPENOIX</h3>			<div class="textwidget"><div class="menu-footer-menu-container"><ul id="menu-footer-menu" class="footer-menu"><li id="menu-item-6922" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6922"><a href="https://www.coopenoix.com/la-cooperative/les-marques-de-coopenoix/">Où trouver nos noix ?</a></li>
+<li id="menu-item-6981" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6981"><a href="https://www.coopenoix.com/recrutement/">Recrutement</a></li>
+<li id="menu-item-5773" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5773"><a target="_blank" href="https://www.coopenoix.com/wp-content/uploads/2026/02/2026-CGV-Noix-Coopenoix_VF.pdf">Conditions de vente</a></li>
+<li id="menu-item-5774" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5774"><a target="_blank" href="https://www.coopenoix.com/wp-content/uploads/2026/02/2025-CGV-Coopenoix_Ang_VF-1.pdf">Terms of Sale</a></li>
+</ul></div>
+<p><img class="alignnone size-medium wp-image-9779" data-tgpli-src="https://www.coopenoix.com/wp-content/uploads/2022/10/image40c-1-300x214.webp" alt="" width="300" height="214" data-tgpli-srcset="https://www.coopenoix.com/wp-content/uploads/2022/10/image40c-1-300x214.webp 300w, https://www.coopenoix.com/wp-content/uploads/2022/10/image40c-1-18x12.webp 18w, https://www.coopenoix.com/wp-content/uploads/2022/10/image40c-1.webp 561w" sizes="(max-width: 300px) 100vw, 300px" data-tgpli-inited="" id="tgpli-6b03f331a94bb" srcset="imageFondAccueil1_files/image40c-1-300x214_Hiq2.webp 300w, imageFondAccueil1_files/image40c-1-18x12_Hiq2.webp 18w, imageFondAccueil1_files/image40c-1_Hiq2.webp 561w" src="imageFondAccueil1_files/image40c-1-300x214_Hiq2.webp"><script>window.tgpQueue.add('tgpli-6b03f331a94bb')</script><noscript><img class="alignnone size-medium wp-image-9779" src="https://www.coopenoix.com/wp-content/uploads/2022/10/image40c-1-300x214.webp" alt="" width="300" height="214" srcset="https://www.coopenoix.com/wp-content/uploads/2022/10/image40c-1-300x214.webp 300w, https://www.coopenoix.com/wp-content/uploads/2022/10/image40c-1-18x12.webp 18w, https://www.coopenoix.com/wp-content/uploads/2022/10/image40c-1.webp 561w" sizes="(max-width: 300px) 100vw, 300px" /></noscript></p>
+</div>
+		</div><div id="custom_recent_posts-4" class="widget inline-column col-md-4 col-sm-6 col-xs-12 count-3 Custom_Recent_Posts" style="position: absolute; left: 404px; top: 0px;"><h3 class="widget-title">Dernières news</h3><ul class="posts  styled"><li class="clearfix gem-pp-posts"><div class="gem-pp-posts-image"><a href="https://www.coopenoix.com/recrutement-des-saisonniers-recolte-2026/"><img data-tgpli-src="https://www.coopenoix.com/wp-content/uploads/2023/01/IMG_6368-thegem-post-thumb-large.webp" data-tgpli-srcset="https://www.coopenoix.com/wp-content/uploads/2023/01/IMG_6368-thegem-post-thumb-small.webp 1x, https://www.coopenoix.com/wp-content/uploads/2023/01/IMG_6368-thegem-post-thumb-large.webp 2x" alt="" data-tgpli-inited="" id="tgpli-6b03f331a94c5" srcset="imageFondAccueil1_files/IMG_6368-thegem-post-thumb-small_Hiq2.webp 1x, imageFondAccueil1_files/IMG_6368-thegem-post-thumb-large_Hiq2.webp 2x" src="imageFondAccueil1_files/IMG_6368-thegem-post-thumb-large_Hiq2.webp"><script>window.tgpQueue.add('tgpli-6b03f331a94c5')</script><noscript><img src="https://www.coopenoix.com/wp-content/uploads/2023/01/IMG_6368-thegem-post-thumb-large.webp" srcset="https://www.coopenoix.com/wp-content/uploads/2023/01/IMG_6368-thegem-post-thumb-small.webp 1x, https://www.coopenoix.com/wp-content/uploads/2023/01/IMG_6368-thegem-post-thumb-large.webp 2x" alt=""/></noscript></a></div><div class="gem-pp-posts-text"> <div class="gem-pp-posts-item"><a href="https://www.coopenoix.com/recrutement-des-saisonniers-recolte-2026/">Recrutement des saisonniers récolte 2026</a></div><div class="gem-pp-posts-date">27 août 2026</div></div></li><li class="clearfix gem-pp-posts"><div class="gem-pp-posts-image"><a href="https://www.coopenoix.com/recrutement-des-saisonniers-recolte-2025/"><img data-tgpli-src="https://www.coopenoix.com/wp-content/uploads/2023/01/IMG_6368-thegem-post-thumb-large.webp" data-tgpli-srcset="https://www.coopenoix.com/wp-content/uploads/2023/01/IMG_6368-thegem-post-thumb-small.webp 1x, https://www.coopenoix.com/wp-content/uploads/2023/01/IMG_6368-thegem-post-thumb-large.webp 2x" alt="" data-tgpli-inited="" id="tgpli-6b03f331a94ca" srcset="imageFondAccueil1_files/IMG_6368-thegem-post-thumb-small_Hiq2.webp 1x, imageFondAccueil1_files/IMG_6368-thegem-post-thumb-large_Hiq2.webp 2x" src="imageFondAccueil1_files/IMG_6368-thegem-post-thumb-large_Hiq2.webp"><script>window.tgpQueue.add('tgpli-6b03f331a94ca')</script><noscript><img src="https://www.coopenoix.com/wp-content/uploads/2023/01/IMG_6368-thegem-post-thumb-large.webp" srcset="https://www.coopenoix.com/wp-content/uploads/2023/01/IMG_6368-thegem-post-thumb-small.webp 1x, https://www.coopenoix.com/wp-content/uploads/2023/01/IMG_6368-thegem-post-thumb-large.webp 2x" alt=""/></noscript></a></div><div class="gem-pp-posts-text"> <div class="gem-pp-posts-item"><a href="https://www.coopenoix.com/recrutement-des-saisonniers-recolte-2025/">Recrutement des saisonniers récolte 2025</a></div><div class="gem-pp-posts-date">22 août 2025</div></div></li><li class="clearfix gem-pp-posts"><div class="gem-pp-posts-image"><a href="https://www.coopenoix.com/salon-biofach-2025-nuremberg-allemagne/"><img data-tgpli-src="https://www.coopenoix.com/wp-content/uploads/2025/01/BF-25_Banner_perso_Visitors_AHV_static_1200x630px_EN-thegem-post-thumb-large.jpg" data-tgpli-srcset="https://www.coopenoix.com/wp-content/uploads/2025/01/BF-25_Banner_perso_Visitors_AHV_static_1200x630px_EN-thegem-post-thumb-small.jpg 1x, https://www.coopenoix.com/wp-content/uploads/2025/01/BF-25_Banner_perso_Visitors_AHV_static_1200x630px_EN-thegem-post-thumb-large.jpg 2x" alt="" data-tgpli-inited="" id="tgpli-6b03f331a94db" srcset="imageFondAccueil1_files/BF-25_Banner_perso_Visitors_AHV_static_1200x630px_E_002_Hiq2.jpg 1x, imageFondAccueil1_files/BF-25_Banner_perso_Visitors_AHV_static_1200x630px_EN-th_Hiq2.jpg 2x" src="imageFondAccueil1_files/BF-25_Banner_perso_Visitors_AHV_static_1200x630px_EN-th_Hiq2.jpg"><script>window.tgpQueue.add('tgpli-6b03f331a94db')</script><noscript><img src="https://www.coopenoix.com/wp-content/uploads/2025/01/BF-25_Banner_perso_Visitors_AHV_static_1200x630px_EN-thegem-post-thumb-large.jpg" srcset="https://www.coopenoix.com/wp-content/uploads/2025/01/BF-25_Banner_perso_Visitors_AHV_static_1200x630px_EN-thegem-post-thumb-small.jpg 1x, https://www.coopenoix.com/wp-content/uploads/2025/01/BF-25_Banner_perso_Visitors_AHV_static_1200x630px_EN-thegem-post-thumb-large.jpg 2x" alt=""/></noscript></a></div><div class="gem-pp-posts-text"> <div class="gem-pp-posts-item"><a href="https://www.coopenoix.com/salon-biofach-2025-nuremberg-allemagne/">SALON BIOFACH 2025 (Nuremberg, Allemagne)</a></div><div class="gem-pp-posts-date">30 janvier 2025</div></div></li></ul></div><div id="text-3" class="widget inline-column col-md-4 col-sm-6 col-xs-12 count-3 widget_text" style="position: absolute; left: 808px; top: 0px;"><h3 class="widget-title">Nous écrire</h3>			<div class="textwidget">
+<div class="wpcf7 js" id="wpcf7-f7976-o1" lang="fr-FR" dir="ltr" data-wpcf7-id="7976">
+<div class="screen-reader-response"><p role="status" aria-live="polite" aria-atomic="true"></p> <ul></ul></div>
+<form action="/#wpcf7-f7976-o1" method="post" class="wpcf7-form init" aria-label="Formulaire de contact" novalidate="novalidate" data-status="init">
+<fieldset class="hidden-fields-container"><legend class="screen-reader-text">Hidden fields</legend><input type="hidden" name="_wpcf7" value="7976" aria-label="_wpcf7"><input type="hidden" name="_wpcf7_version" value="6.1.7" aria-label="_wpcf7_version"><input type="hidden" name="_wpcf7_locale" value="fr_FR" aria-label="_wpcf7_locale"><input type="hidden" name="_wpcf7_unit_tag" value="wpcf7-f7976-o1" aria-label="_wpcf7_unit_tag"><input type="hidden" name="_wpcf7_container_post" value="0" aria-label="_wpcf7_container_post"><input type="hidden" name="_wpcf7_posted_data_hash" value="" aria-label="_wpcf7_posted_data_hash"><input type="hidden" name="_wpcf7_recaptcha_response" value="0cAFcWeA5IgCyHbE3zFYnxjkdxXmcrrE123ROugo5rXhswY9OBwUOLCwHWCgWtleDDEfg_kI8RurwgVousiwwKRUjANcPGwTfe40YE0FeHif1UzrLS3ck7xMCJGve_F1ZF0KaEVXoQ6mAlO1yPO59gJMk0BwsIu-hFM9Va0urkm1JKwlK-8PI--SppmgijlhE0uuT9RveLX19PRWz0csvgxFSFc3cuyYBbD-alGfAD1BRtkvRz4VVdYICA9qNhj0lY_rnz_7H1KhePVnkbzafxyE14zy33Q7JdITEJjoLi5ZVXdZ9qJbNpJ5R3bl5_-FvPiXC3Vrskf3csUbYvv5uNdlex3K3O7647RopQF5bFGbMFkjL_4ba8fT6axUDNtj9NLkn--wf4Urjcyy2bvH54u464d27gcggtQnD1LP6kYQuYw3pfMYomtWF2QtyEGtk1oSaOkpjGWv2330w_Y2kIH5saXiJtXZHdpJAfRkTtgaPHhNDjbpb-I8UPK9e2y1VCODZArcE89wCJZWIGIdKw6q2hVBuATuJQUIaXIlKTN66OFIsLM4T7K6ZjM5jRV0kjXh5-u_CrojZI8ZYdNg0vxl959S6HLO4RwdJ00u7eNu3oqLISMg7unK4Q0RKzLafoCd3ty6QLXiP2y2zfXKqXTT7QkLGb7zg8QBSv9wNgYDeML_K0Pk7nzQkePlmH5f6Nqwiu0poiTljL6UB1WkBOt26_VcEfTlfC7lZGbvxIN_fzdj1A-tN-0MO2WSC6Jg3V-zeYlh2CFJcz9KWMXaxummO8rVg9nhUE6sMDQ5tgHPHvBgPc3U8ZX1pHbXFy8wiuc9fF0OpkMHGs01voDQG_5Vuxo6BeVnoD6qDqIHpGBz8sdkLf8hW-uLGU98gs3WwMB9pr4BPf8vS31EtKuLt4aJAQQ9gYlfDR09M1ebLNl7pkFrw-PA5ULdAOKp7J2yp75RWQeK0C5yIirwC7FRxyO4ETt74Oc6HbvBek4Ko0cQGx8G7bBAGVq7C3ZjTeNjOuc4nhuklxsM6Wctd6BvbaLol2MvgQJADwelzYOR00GrpgNA9Yi3R2_G90cPnksLN5plNoYHhBPHhD6o6T5m7UIW8bDl5Y_YIqqHY-T4IhOSKTIwouTSL7Mp61BrXpaKY7aX6lmOGicodyx8vMZ3fT9HEM3Q7CV5zrAzP9XrcJXI-zsPccV0WQMvSbWkUoCjDfGhnT7F31ck83DMBy4JMXcYP3AKtN1NWOrvQroGzgkr-wpIr8TFpSFxCOGV51zRpnnbcDtorM29qxNBjgOX4V7El7VyDrD7AM3CFzSjQXuHYwEf3_4zK650-nLgKCaaKSRz7t9FEEYpnfhJEZjDQjxYDn4N46Dn_ogh7rW4lptTJGYK3mIPgM5bUrWhgz_gOPknj-jtrZspvmle-r87_8__WDV8kANtJ6ylIBlJa2EDZySIgJOJFzjzX8zewcb_YqzkD8lihJYuEoIGIr7vXtOKA6P6CC5xfeUUYwsQ8LR-uPArfl1jq-N3RaqVIh1zB5o6E67EYZzByda61utm0QkMMs3BZpqs4xZjicL3bb4RBsGqFzF66ilsmWRmg30QCWokmiQRstBGqVk4Y8I4PoBLtqvKhuEpyOfaRZN-Fp53BMZF8m_7oU3Gm8GDtgf17JIWlUM94Ob3LsxHiEUrAYS5yedaPPsvQ8TREr5vk2p_PKGq-13J7x0qzfiWt8YvcX3lLy93lkjPM3EMcPgA04892N24uM1w1C5SK7qEvoY-fvejdOa-hP04fQVp4QTJZOn3cL6kDKq2tJZeiOhsNGXuoNvJNKA8nozR0l0Mk8zGBOS14NnVLT5uzRh_v1TtNpU3i71Y_1RVFpVRhORyRblls46fBoBa1LU32ZJgtrdHxVwoMzm8oi42FSCkHKX9hwEK-ZKoV8Eo52taoZNPtqMxJnatrenSSVIWYpjXmZh75OlKpHfNdvDwyEz5o-eOOszMfL850iCKZEZc9qk4V97pKa_L9yr3pyw-6x__rps5lT3-re1W7g0vIAIrE9ozu7TATQOOPlWYspSFMK9OWRtJ5eU4ImgA-KwInAWMPiEmUOLI62Epq84e6OGRapAzpW1VOb5qROyf5mstQ1Y81F1-1Y-fKckHTg7eE4OetDDYC39Ap0rcWBtsz_05YPb6NXwH19zBwPyAzpHcrTwAOLEWWM8syYxvgFS_3OqdvJ4NOluFAjRl_y75e7KsI5xlTI-3wsaXeu9jWoMxVrQkgCVt7Ux6HNOTnowv3ywK6OUVFoFxJB3GqJ11DpLoIjK8_3ZLQek4MQyu5zm_wTLTqTuuW9AzrmyBAZOerZ-7f4wR52Zndxx7roMW2QjyNVPHNOsMuKYBoZCyrH" aria-label="_wpcf7_recaptcha_response">
+</fieldset>
+Coopenoix ne livre pas les particuliers <br>(*champ obligatoire)
+
+<label> Nom* / Name*
+    <span class="wpcf7-form-control-wrap" data-name="your-name"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" type="text" name="your-name" aria-label="your-name"></span> </label>
+
+<label> E-mail*
+    <span class="wpcf7-form-control-wrap" data-name="your-email"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email" aria-required="true" aria-invalid="false" type="email" name="your-email" aria-label="your-email"></span> </label>
+
+<label> Pays* / Country*
+<span class="wpcf7-form-control-wrap" data-name="your-country"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" type="text" name="your-country" aria-label="your-country"></span> </label>
+
+<label> Objet / Subject
+    <span class="wpcf7-form-control-wrap" data-name="your-subject"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" type="text" name="your-subject" aria-label="your-subject"></span> </label>
+
+<label> Message
+    <span class="wpcf7-form-control-wrap" data-name="your-message"><textarea cols="40" rows="10" maxlength="2000" class="wpcf7-form-control wpcf7-textarea" aria-invalid="false" name="your-message" aria-label="your-message"></textarea></span> </label>
+
+<input class="wpcf7-form-control wpcf7-submit has-spinner" type="submit" value="Envoyer / Send"><span class="wpcf7-spinner"></span><div class="wpcf7-response-output" aria-hidden="true"></div>
+</form>
+</div>
+
+<p><img class="wp-image-6530 size-full alignleft" style="margin-bottom: 0;" data-tgpli-src="https://www.coopenoix.com/wp-content/uploads/2021/09/56843-drapeau-italie-90x150cm.jpg" alt="" width="50" data-tgpli-inited="" id="tgpli-6b03f331a94e3" src="imageFondAccueil1_files/56843-drapeau-italie-90x150cm_Hiq2.jpg"><script>window.tgpQueue.add('tgpli-6b03f331a94e3')</script><noscript><img class="wp-image-6530 size-full alignleft" style="margin-bottom: 0;" src="https://www.coopenoix.com/wp-content/uploads/2021/09/56843-drapeau-italie-90x150cm.jpg" alt="" width="50" /></noscript>Italia&nbsp;:</p>
+<p>il nostro ufficio commerciale si chiama Alimex<br>
+<strong>Tel.</strong> +39 0535 85130 <a href="https://www.alimex.it/" target="_blank" rel="noopener"><img class="alignnone size-medium wp-image-6531" style="background-color: white; border-radius: 8px; float: right; margin-right: 20px; margin-top: 10px;" data-tgpli-src="https://www.coopenoix.com/wp-content/uploads/2021/09/1280-520-max-300x122.png" alt="" width="150" height="60" data-tgpli-srcset="https://www.coopenoix.com/wp-content/uploads/2021/09/1280-520-max-300x122.png 300w, https://www.coopenoix.com/wp-content/uploads/2021/09/1280-520-max-1024x416.png 1024w, https://www.coopenoix.com/wp-content/uploads/2021/09/1280-520-max-768x312.png 768w, https://www.coopenoix.com/wp-content/uploads/2021/09/1280-520-max.png 1280w" sizes="(max-width: 150px) 100vw, 150px" data-tgpli-inited="" id="tgpli-6b03f331a94ea" srcset="imageFondAccueil1_files/1280-520-max-300x122_Hiq2.png 300w, imageFondAccueil1_files/1280-520-max-1024x416_Hiq2.png 1024w, imageFondAccueil1_files/1280-520-max-768x312_Hiq2.png 768w, imageFondAccueil1_files/1280-520-max_Hiq2.png 1280w" src="imageFondAccueil1_files/1280-520-max-300x122_Hiq2.png"><script>window.tgpQueue.add('tgpli-6b03f331a94ea')</script><noscript><img class="alignnone size-medium wp-image-6531" style="background-color: white; border-radius: 8px; float: right; margin-right: 20px; margin-top: 10px;" src="https://www.coopenoix.com/wp-content/uploads/2021/09/1280-520-max-300x122.png" alt="" width="150" height="60" srcset="https://www.coopenoix.com/wp-content/uploads/2021/09/1280-520-max-300x122.png 300w, https://www.coopenoix.com/wp-content/uploads/2021/09/1280-520-max-1024x416.png 1024w, https://www.coopenoix.com/wp-content/uploads/2021/09/1280-520-max-768x312.png 768w, https://www.coopenoix.com/wp-content/uploads/2021/09/1280-520-max.png 1280w" sizes="(max-width: 150px) 100vw, 150px" /></noscript></a><br>
+<strong>Mail :</strong> <a href="mailto:info@alimex.it">info@alimex.it</a><br>
+<a href="http://www.alimex.it/"><strong>www.alimex.it</strong></a></p>
+</div>
+		</div></div><!-- .footer-widget-area -->
+				</div>
+			</footer><!-- #colophon -->
+			
+			
+			<footer id="footer-nav" class="site-footer">
+				<div class="container"><div class="row">
+
+					<div class="col-md-3 col-md-push-9">
+													<div id="footer-socials"><div class="socials inline-inside socials-colored">
+																														<a href="https://www.facebook.com/people/Coopenoix-Officiel-France-Depuis-1929/61560061714810/?locale=fr_FR" target="_blank" title="Facebook" class="socials-item"><i class="socials-item-icon facebook"></i></a>
+																																								<a href="https://www.linkedin.com/company/coopenoix/" target="_blank" title="LinkedIn" class="socials-item"><i class="socials-item-icon linkedin"></i></a>
+																																																																								
+																																																																								
+										<a href="https://www.youtube.com/channel/UCynag11BVDKcQG1awogZEhw" target="_blank" title="YouTube" class="socials-item"><i class="socials-item-icon youtube"></i></a>
+																																																																								
+																																																																								
+																																																																								
+																																																																								
+																																																																								
+																																																																								
+																																																																								
+																																																																								
+																																																																			</div></div><!-- #footer-socials -->
+											</div>
+
+					<div class="col-md-6">
+												<nav id="footer-navigation" class="site-navigation footer-navigation centered-box" role="navigation">
+							<ul id="footer-menu" class="nav-menu styled clearfix inline-inside"><li id="menu-item-5111" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5111"><a href="https://www.coopenoix.com/mentions-legales/">MENTIONS LEGALES</a></li>
+<li id="menu-item-5117" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5117"><a href="https://www.coopenoix.com/presse/">ESPACE PRESSE</a></li>
+</ul>						</nav>
+											</div>
+
+					<div class="col-md-3 col-md-pull-9"><div class="footer-site-info">2021 © Coopenoix</div></div>
+
+				</div></div>
+			</footer><!-- #footer-nav -->
+						
+			</div><!-- #page -->
+
+	
+	<template id="tp-language" data-tp-language="fr_FR"></template><script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/thegem-elementor-child/*","/wp-content/themes/thegem-elementor/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+			<script>
+				( () => {
+					const lazyloadRunObserver = () => {
+						const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
+						const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
+							entries.forEach( ( entry ) => {
+								if ( entry.isIntersecting ) {
+									let lazyloadBackground = entry.target;
+									if( lazyloadBackground ) {
+										lazyloadBackground.classList.add( 'e-lazyloaded' );
+									}
+									lazyloadBackgroundObserver.unobserve( entry.target );
+								}
+							});
+						}, { rootMargin: '200px 0px 200px 0px' } );
+						lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
+							lazyloadBackgroundObserver.observe( lazyloadBackground );
+						} );
+					};
+					const events = [
+						'DOMContentLoaded',
+						'elementor/lazyload/observe',
+					];
+					events.forEach( ( event ) => {
+						document.addEventListener( event, lazyloadRunObserver );
+					} );
+				} )();
+			</script>
+			
+<link rel="stylesheet" id="thegem-lazy-loading-animations-css" href="imageFondAccueil1_files/thegem-lazy-loading-animations_Hiq2.css" media="all">
+<script id="remove-weak-pw-js" src="imageFondAccueil1_files/remove-weak-pw_Hiq2.js"></script>
+<script id="thegem-form-elements-js" src="imageFondAccueil1_files/thegem-form-elements.min_Hiq2.js"></script>
+<script id="jquery-easing-js" src="imageFondAccueil1_files/jquery.easing_Hiq2.js"></script>
+<script id="SmoothScroll-js" src="imageFondAccueil1_files/SmoothScroll_Hiq2.js"></script>
+<script id="thegem-menu-init-script-js-extra">
+var thegem_dlmenu_settings = {"ajax_url":"https://www.coopenoix.com/wp-admin/admin-ajax.php","backLabel":"Back","showCurrentLabel":"Show this page"};
+//# sourceURL=thegem-menu-init-script-js-extra
+</script>
+<script id="thegem-menu-init-script-js" src="imageFondAccueil1_files/thegem-menu_init_Hiq2.js"></script>
+<script id="thegem-header-js" src="imageFondAccueil1_files/thegem-header_Hiq2.js"></script>
+<script id="thegem-scripts-js-extra">
+var thegem_scripts_data = {"ajax_url":"https://www.coopenoix.com/wp-admin/admin-ajax.php","ajax_nonce":"86c3c9c063"};
+//# sourceURL=thegem-scripts-js-extra
+</script>
+<script id="thegem-scripts-js" src="imageFondAccueil1_files/functions_Hiq2.js"></script>
+<script id="jquery-mousewheel-js" src="imageFondAccueil1_files/jquery.mousewheel.pack_Hiq2.js"></script>
+<script id="jquery-fancybox-js" src="imageFondAccueil1_files/jquery.fancybox.min_Hiq2.js"></script>
+<script id="fancybox-init-script-js" src="imageFondAccueil1_files/jquery.fancybox-init_Hiq2.js"></script>
+<script id="wp-hooks-js" src="imageFondAccueil1_files/hooks.min_Hiq2.js"></script>
+<script id="wp-i18n-js" src="imageFondAccueil1_files/i18n.min_Hiq2.js"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="swv-js" src="imageFondAccueil1_files/index_Hiq2.js"></script>
+<script id="contact-form-7-js-translations">
+( function( domain, translations ) {
+	var localeData = translations.locale_data[ domain ] || translations.locale_data.messages;
+	localeData[""].domain = domain;
+	wp.i18n.setLocaleData( localeData, domain );
+} )( "contact-form-7", {"translation-revision-date":"2026-09-29 08:22:41+0000","generator":"GlotPress\/4.1.0","domain":"messages","locale_data":{"messages":{"":{"domain":"messages","plural-forms":"nplurals=2; plural=n > 1;","lang":"fr"},"This contact form is placed in the wrong place.":["Ce formulaire de contact est plac\u00e9 dans un mauvais endroit."],"Error:":["Erreur\u00a0:"]}},"comment":{"reference":"includes\/js\/index.js"}} );
+//# sourceURL=contact-form-7-js-translations
+</script>
+<script id="contact-form-7-js-before">
+var wpcf7 = {
+    "api": {
+        "root": "https:\/\/www.coopenoix.com\/wp-json\/",
+        "namespace": "contact-form-7\/v1"
+    }
+};
+//# sourceURL=contact-form-7-js-before
+</script>
+<script id="contact-form-7-js" src="imageFondAccueil1_files/index_003_Hiq2.js"></script>
+<script id="google-recaptcha-js" src="imageFondAccueil1_files/api_Hiq2.js"></script>
+<script id="wp-polyfill-js" src="imageFondAccueil1_files/wp-polyfill.min_Hiq2.js"></script>
+<script id="wpcf7-recaptcha-js-before">
+var wpcf7_recaptcha = {
+    "sitekey": "6LdFOy8gAAAAAF2XjIEDz6IAqUq7qzAyga2eBYy9",
+    "actions": {
+        "homepage": "homepage",
+        "contactform": "contactform"
+    }
+};
+//# sourceURL=wpcf7-recaptcha-js-before
+</script>
+<script id="wpcf7-recaptcha-js" src="imageFondAccueil1_files/index_002_Hiq2.js"></script>
+<script id="elementor-webpack-runtime-js" src="imageFondAccueil1_files/webpack.runtime.min_Hiq2.js"></script>
+<script id="elementor-frontend-modules-js" src="imageFondAccueil1_files/frontend-modules.min_Hiq2.js"></script>
+<script id="jquery-ui-core-js-before">
+jQuery.uiBackCompat = true;
+//# sourceURL=jquery-ui-core-js-before
+</script>
+<script id="jquery-ui-core-js" src="imageFondAccueil1_files/core.min_Hiq2.js"></script>
+<script id="elementor-frontend-js-before">
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Partager sur Facebook","shareOnX":"Share on X","pinIt":"L\u2019\u00e9pingler","download":"T\u00e9l\u00e9charger","downloadImage":"T\u00e9l\u00e9charger une image","fullscreen":"Plein \u00e9cran","zoom":"Zoom","share":"Partager","playVideo":"Lire la vid\u00e9o","previous":"Pr\u00e9c\u00e9dent","next":"Suivant","close":"Fermer","a11yCarouselPrevSlideMessage":"Diapositive pr\u00e9c\u00e9dente","a11yCarouselNextSlideMessage":"Diapositive suivante","a11yCarouselFirstSlideMessage":"Ceci est la premi\u00e8re diapositive","a11yCarouselLastSlideMessage":"Ceci est la derni\u00e8re diapositive","a11yCarouselPaginationBulletMessage":"Aller \u00e0 la diapositive"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Portrait mobile","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Paysage","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablette en mode portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablette en mode paysage","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Portable","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"\u00c9cran large","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"4.2.4","is_static":false,"experimentalFeatures":{"additional_custom_breakpoints":true,"e_panel_promotions":true,"global_classes_should_enforce_capabilities":true,"e_variables":true,"e_opt_in_v4_page":true,"e_components":true,"e_interactions":true,"e_widget_creation":true,"import-export-customization":true},"urls":{"assets":"https:\/\/www.coopenoix.com\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/www.coopenoix.com\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/www.coopenoix.com\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"df11624701","atomicFormsSendForm":"c539470d50"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description"},"post":{"id":6,"title":"Noix%20de%20Grenoble%20et%20cerneaux%20de%20noix%2C%20coop%C3%A9rative%20de%20producteurs","excerpt":"","featuredImage":false}};
+//# sourceURL=elementor-frontend-js-before
+</script>
+<script id="elementor-frontend-js" src="imageFondAccueil1_files/frontend.min_Hiq2.js"></script><span id="elementor-device-mode" class="elementor-screen-only"></span>
+<script id="thegem-lazy-loading-js" src="imageFondAccueil1_files/thegem-lazyLoading_Hiq2.js"></script><div class="lazy-loading-timer-element"></div>
+<script id="thegem-isotope-js-js" src="imageFondAccueil1_files/isotope.min_Hiq2.js"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://www.coopenoix.com/wp-includes/js/wp-emoji-release.min.js?ver=785f46693a5d75ca4a140d27bd7df8ca"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
+//# sourceURL=https://www.coopenoix.com/wp-includes/js/wp-emoji-loader.min.js
+</script>
+<script>
+	(function() {
+		var queue = window.thegem_nonce_update_queue;
+		if (!queue || !queue.length) return;
+
+		var fd = new FormData();
+		fd.append("action", "thegem_refresh_nonce");
+		fd.append("items", JSON.stringify(queue));
+
+		fetch("https://www.coopenoix.com/wp-admin/admin-ajax.php", { method: "POST", body: fd })
+			.then(function(r) { return r.json(); })
+			.then(function(res) {
+				if (res.success && res.data.items) {
+					res.data.items.forEach(function(item) {
+						if (window[item.obj]) {
+							window[item.obj][item.key] = item.nonce;
+						}
+					});
+				}
+			});
+	})();
+	</script>
+			<div id="ajax-search-params"></div>
+			<div class="thegem-fullscreen-search " data-id="header-search">
+		<form role="search" class="searchform sf" action="https://www.coopenoix.com/" method="GET">
+			<input class="thegem-fullscreen-searchform-input sf-input" type="text" placeholder="Start typing to search..." name="s" aria-label="Rechercher">
+						<div class="sf-close" role="button" aria-label="Rechercher"></div>
+		</form>
+		<div class="search-scroll">
+						<div class="sf-result">
+				<div class="result-sections"></div>
+			</div>
+		</div>
+
+	</div>
+	
+		<!-- Cookie Compliance for WordPress (formerly Compliance by Hu-manity.co) plugin v3.1.11 https://cookie-compliance.co/ -->
+		<div id="cookie-notice" role="dialog" class="cookie-notice-hidden cookie-revoke-hidden cn-position-bottom cn-effect-fade" aria-label="Cookie Compliance" style="background-color: rgba(44,46,61,1);"><div class="cookie-notice-container" style="color: #fff"><span id="cn-notice-text" class="cn-text-container">Notre
+ site Web utilise des cookies pour vous garantir la meilleure expérience
+ possible sur notre site. En continuant à naviguer sur notre site, vous 
+acceptez notre utilisation des cookies.</span><span id="cn-notice-buttons" class="cn-buttons-container"><button id="cn-accept-cookie" data-cookie-set="accept" class="cn-set-cookie cn-button" aria-label="Accepter" style="background-color: #7c9b0f">Accepter</button><button id="cn-refuse-cookie" data-cookie-set="refuse" class="cn-set-cookie cn-button" aria-label="Refuser" style="background-color: #7c9b0f">Refuser</button></span><button type="button" id="cn-close-notice" data-cookie-set="accept" class="cn-close-icon" aria-label="Refuser" tabindex="0"></button></div>
+			
+		</div>
+		<!-- / Cookie Compliance for WordPress plugin --><script type="text/javascript">(function() {var parent = document.getElementById("page");var deferredFile1 = document.createElement("link");deferredFile1.rel = "stylesheet";deferredFile1.type = "text/css";deferredFile1.href = "https://www.coopenoix.com/wp-content/themes/thegem-elementor/css/icons-elegant.css?ver=1.0.0";document.body.appendChild(deferredFile1);var deferredFile2 = document.createElement("link");deferredFile2.rel = "stylesheet";deferredFile2.type = "text/css";deferredFile2.href = "https://www.coopenoix.com/wp-content/themes/thegem-elementor/css/icons-elegant.css?ver=1.0.0";document.body.appendChild(deferredFile2);var deferredFile3 = document.createElement("link");deferredFile3.rel = "stylesheet";deferredFile3.type = "text/css";deferredFile3.href = "https://www.coopenoix.com/wp-content/themes/thegem-elementor/css/icons-material.css?ver=1.0.0";document.body.appendChild(deferredFile3);var deferredFile4 = document.createElement("link");deferredFile4.rel = "stylesheet";deferredFile4.type = "text/css";deferredFile4.href = "https://www.coopenoix.com/wp-content/themes/thegem-elementor/css/icons-material.css?ver=1.0.0";document.body.appendChild(deferredFile4);var deferredFile5 = document.createElement("link");deferredFile5.rel = "stylesheet";deferredFile5.type = "text/css";deferredFile5.href = "https://www.coopenoix.com/wp-content/themes/thegem-elementor/css/icons-fontawesome.css?ver=5.12.3.1";document.body.appendChild(deferredFile5);window.addEventListener("load",function(){var elem = document.getElementById("thegem-preloader-inline-css");setTimeout(function() { if (elem!==null && elem.parentNode!==null) elem.parentNode.removeChild(elem) }, 300); });})();</script><link rel="stylesheet" type="text/css" href="imageFondAccueil1_files/icons-elegant_Hiq2.css"><link rel="stylesheet" type="text/css" href="imageFondAccueil1_files/icons-elegant_Hiq2.css"><link rel="stylesheet" type="text/css" href="imageFondAccueil1_files/icons-material_Hiq2.css"><link rel="stylesheet" type="text/css" href="imageFondAccueil1_files/icons-material_Hiq2.css"><link rel="stylesheet" type="text/css" href="imageFondAccueil1_files/icons-fontawesome_Hiq2.css">
+
+
+<div><div class="grecaptcha-badge" data-style="bottomright" style="width: 256px; height: 60px; display: block; transition: right 0.3s; position: fixed; bottom: 14px; right: -186px; box-shadow: gray 0px 0px 5px; border-radius: 2px; overflow: hidden;"><div class="grecaptcha-logo"><iframe title="reCAPTCHA" width="256" height="60" role="presentation" name="a-rl7xjkuer9bu" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="imageFondAccueil1_files/anchor_Hiq2.html"></iframe></div><div class="grecaptcha-error"></div><textarea id="g-recaptcha-response-100000" name="g-recaptcha-response" class="g-recaptcha-response" style="width: 250px; height: 40px; border: 1px solid rgb(193, 193, 193); margin: 10px 25px; padding: 0px; resize: none; display: none;">0cAFcWeA5IgCyHbE3zFYnxjkdxXmcrrE123ROugo5rXhswY9OBwUOLCwHWCgWtleDDEfg_kI8RurwgVousiwwKRUjANcPGwTfe40YE0FeHif1UzrLS3ck7xMCJGve_F1ZF0KaEVXoQ6mAlO1yPO59gJMk0BwsIu-hFM9Va0urkm1JKwlK-8PI--SppmgijlhE0uuT9RveLX19PRWz0csvgxFSFc3cuyYBbD-alGfAD1BRtkvRz4VVdYICA9qNhj0lY_rnz_7H1KhePVnkbzafxyE14zy33Q7JdITEJjoLi5ZVXdZ9qJbNpJ5R3bl5_-FvPiXC3Vrskf3csUbYvv5uNdlex3K3O7647RopQF5bFGbMFkjL_4ba8fT6axUDNtj9NLkn--wf4Urjcyy2bvH54u464d27gcggtQnD1LP6kYQuYw3pfMYomtWF2QtyEGtk1oSaOkpjGWv2330w_Y2kIH5saXiJtXZHdpJAfRkTtgaPHhNDjbpb-I8UPK9e2y1VCODZArcE89wCJZWIGIdKw6q2hVBuATuJQUIaXIlKTN66OFIsLM4T7K6ZjM5jRV0kjXh5-u_CrojZI8ZYdNg0vxl959S6HLO4RwdJ00u7eNu3oqLISMg7unK4Q0RKzLafoCd3ty6QLXiP2y2zfXKqXTT7QkLGb7zg8QBSv9wNgYDeML_K0Pk7nzQkePlmH5f6Nqwiu0poiTljL6UB1WkBOt26_VcEfTlfC7lZGbvxIN_fzdj1A-tN-0MO2WSC6Jg3V-zeYlh2CFJcz9KWMXaxummO8rVg9nhUE6sMDQ5tgHPHvBgPc3U8ZX1pHbXFy8wiuc9fF0OpkMHGs01voDQG_5Vuxo6BeVnoD6qDqIHpGBz8sdkLf8hW-uLGU98gs3WwMB9pr4BPf8vS31EtKuLt4aJAQQ9gYlfDR09M1ebLNl7pkFrw-PA5ULdAOKp7J2yp75RWQeK0C5yIirwC7FRxyO4ETt74Oc6HbvBek4Ko0cQGx8G7bBAGVq7C3ZjTeNjOuc4nhuklxsM6Wctd6BvbaLol2MvgQJADwelzYOR00GrpgNA9Yi3R2_G90cPnksLN5plNoYHhBPHhD6o6T5m7UIW8bDl5Y_YIqqHY-T4IhOSKTIwouTSL7Mp61BrXpaKY7aX6lmOGicodyx8vMZ3fT9HEM3Q7CV5zrAzP9XrcJXI-zsPccV0WQMvSbWkUoCjDfGhnT7F31ck83DMBy4JMXcYP3AKtN1NWOrvQroGzgkr-wpIr8TFpSFxCOGV51zRpnnbcDtorM29qxNBjgOX4V7El7VyDrD7AM3CFzSjQXuHYwEf3_4zK650-nLgKCaaKSRz7t9FEEYpnfhJEZjDQjxYDn4N46Dn_ogh7rW4lptTJGYK3mIPgM5bUrWhgz_gOPknj-jtrZspvmle-r87_8__WDV8kANtJ6ylIBlJa2EDZySIgJOJFzjzX8zewcb_YqzkD8lihJYuEoIGIr7vXtOKA6P6CC5xfeUUYwsQ8LR-uPArfl1jq-N3RaqVIh1zB5o6E67EYZzByda61utm0QkMMs3BZpqs4xZjicL3bb4RBsGqFzF66ilsmWRmg30QCWokmiQRstBGqVk4Y8I4PoBLtqvKhuEpyOfaRZN-Fp53BMZF8m_7oU3Gm8GDtgf17JIWlUM94Ob3LsxHiEUrAYS5yedaPPsvQ8TREr5vk2p_PKGq-13J7x0qzfiWt8YvcX3lLy93lkjPM3EMcPgA04892N24uM1w1C5SK7qEvoY-fvejdOa-hP04fQVp4QTJZOn3cL6kDKq2tJZeiOhsNGXuoNvJNKA8nozR0l0Mk8zGBOS14NnVLT5uzRh_v1TtNpU3i71Y_1RVFpVRhORyRblls46fBoBa1LU32ZJgtrdHxVwoMzm8oi42FSCkHKX9hwEK-ZKoV8Eo52taoZNPtqMxJnatrenSSVIWYpjXmZh75OlKpHfNdvDwyEz5o-eOOszMfL850iCKZEZc9qk4V97pKa_L9yr3pyw-6x__rps5lT3-re1W7g0vIAIrE9ozu7TATQOOPlWYspSFMK9OWRtJ5eU4ImgA-KwInAWMPiEmUOLI62Epq84e6OGRapAzpW1VOb5qROyf5mstQ1Y81F1-1Y-fKckHTg7eE4OetDDYC39Ap0rcWBtsz_05YPb6NXwH19zBwPyAzpHcrTwAOLEWWM8syYxvgFS_3OqdvJ4NOluFAjRl_y75e7KsI5xlTI-3wsaXeu9jWoMxVrQkgCVt7Ux6HNOTnowv3ywK6OUVFoFxJB3GqJ11DpLoIjK8_3ZLQek4MQyu5zm_wTLTqTuuW9AzrmyBAZOerZ-7f4wR52Zndxx7roMW2QjyNVPHNOsMuKYBoZCyrH</textarea></div><iframe style="display: none;"></iframe></div></body></html>
